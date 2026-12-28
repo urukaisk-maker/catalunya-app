@@ -1,22 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
-  <title id="title">Vallès Oriental</title>
-  <desc id="desc">Il·lustració conceptual de Vallès Oriental per a l'Explorador de Catalunya.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="hsl(43 42% 11%)"/>
-      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
-    </linearGradient>
-  </defs>
-  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
-  <circle cx="450" cy="274" r="11" fill="hsl(240 78% 72%)" opacity="0.02"/><circle cx="249" cy="239" r="13" fill="hsl(240 78% 72%)" opacity="0.19"/><circle cx="585" cy="317" r="10" fill="hsl(240 78% 72%)" opacity="0.00"/><circle cx="56" cy="293" r="6" fill="hsl(240 78% 72%)" opacity="0.22"/><circle cx="357" cy="179" r="13" fill="hsl(240 78% 72%)" opacity="0.11"/><circle cx="139" cy="74" r="11" fill="hsl(240 78% 72%)" opacity="0.21"/><circle cx="536" cy="85" r="14" fill="hsl(240 78% 72%)" opacity="0.05"/><circle cx="491" cy="158" r="5" fill="hsl(240 78% 72%)" opacity="0.04"/><circle cx="154" cy="272" r="5" fill="hsl(240 78% 72%)" opacity="0.09"/><circle cx="329" cy="264" r="13" fill="hsl(240 78% 72%)" opacity="0.14"/><path d="M56 46h229" stroke="hsl(198 72% 61%)" stroke-width="1" opacity=".18"/><path d="M2 298h148" stroke="hsl(198 72% 61%)" stroke-width="1" opacity=".18"/><path d="M175 54h289" stroke="hsl(198 72% 61%)" stroke-width="1" opacity=".18"/><path d="M59 111h179" stroke="hsl(198 72% 61%)" stroke-width="1" opacity=".18"/><path d="M143 214h210" stroke="hsl(198 72% 61%)" stroke-width="1" opacity=".18"/>
-  <path d="M0 300 640 210v150H0z" fill="hsl(198 72% 61%)" opacity=".08"/>
-  <g>
-          <path d="M185 102 290 74l113 45 44 103-81 78-135-18-73-86z" fill="hsl(198 72% 61%)" opacity=".22" stroke="hsl(198 72% 61%)" stroke-width="5"/>
-          <path d="M226 131 307 112l70 29 25 66-53 48-88-11-46-54z" fill="none" stroke="hsl(240 78% 72%)" stroke-width="4" stroke-dasharray="8 8"/>
-          <circle cx="290" cy="176" r="12" fill="hsl(240 78% 72%)"/>
-          <circle cx="355" cy="214" r="8" fill="hsl(198 72% 61%)"/>
-          <circle cx="240" cy="235" r="8" fill="hsl(198 72% 61%)"/>
-        </g>
-  <text x="34" y="42" fill="hsl(240 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
-  <text x="34" y="334" fill="hsl(198 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text>
-</svg>
+<title id="title">Vallès Oriental</title><desc id="desc">Il·lustració vectorial conceptual de Vallès Oriental, inspirada en montseny.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#253f3d"/><stop offset="1" stop-color="#101a27"/></linearGradient></defs>
+<rect width="640" height="360" rx="24" fill="url(#bg)"/><circle cx="355" cy="318" r="6" fill="#88b78a" opacity="0.05"/><circle cx="449" cy="171" r="7" fill="#88b78a" opacity="0.03"/><circle cx="254" cy="197" r="14" fill="#88b78a" opacity="0.10"/><circle cx="117" cy="297" r="10" fill="#88b78a" opacity="0.02"/><circle cx="401" cy="267" r="6" fill="#88b78a" opacity="0.11"/><circle cx="93" cy="131" r="4" fill="#88b78a" opacity="0.06"/><circle cx="254" cy="317" r="7" fill="#88b78a" opacity="0.21"/><circle cx="173" cy="139" r="7" fill="#88b78a" opacity="0.11"/><circle cx="81" cy="314" r="13" fill="#88b78a" opacity="0.00"/><circle cx="266" cy="321" r="6" fill="#88b78a" opacity="0.03"/><path d="M139 134h145" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M30 123h170" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M164 74h100" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M47 79h113" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M78 92h178" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M0 310l140.0-235 140.0 235z" fill="#88b78a" opacity=".22"/><path d="M140.0 75l39.2 56.4-14-7-12 11-11-12z" fill="#f5f1df" opacity=".85"/><path d="M230 310l150.0-280 150.0 280z" fill="#88b78a" opacity=".22"/><path d="M380.0 30l42.00000000000001 67.2-14-7-12 11-11-12z" fill="#f5f1df" opacity=".85"/><path d="M460 310l115.0-190 115.0 190z" fill="#88b78a" opacity=".22"/><path d="M575.0 120l32.2 45.6-14-7-12 11-11-12z" fill="#f5f1df" opacity=".85"/><path d="M190 290q130-45 260 0v35H190z" fill="#58bfc1" opacity=".55"/>
+<path d="M0 300 640 210v150H0z" fill="#5cd1c1" opacity=".06"/>
+<text x="34" y="42" fill="#e1c994" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+<text x="34" y="334" fill="#e1c994" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text></svg>

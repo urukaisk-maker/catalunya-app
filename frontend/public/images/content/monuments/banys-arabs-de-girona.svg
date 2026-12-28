@@ -1,23 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
-  <title id="title">Banys Àrabs de Girona</title>
-  <desc id="desc">Il·lustració conceptual de Banys Àrabs de Girona per a l'Explorador de Catalunya.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="hsl(199 42% 11%)"/>
-      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
-    </linearGradient>
-  </defs>
-  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
-  <circle cx="420" cy="278" r="10" fill="hsl(36 78% 72%)" opacity="0.25"/><circle cx="512" cy="295" r="11" fill="hsl(36 78% 72%)" opacity="0.17"/><circle cx="335" cy="139" r="10" fill="hsl(36 78% 72%)" opacity="0.06"/><circle cx="354" cy="94" r="6" fill="hsl(36 78% 72%)" opacity="0.12"/><circle cx="371" cy="316" r="5" fill="hsl(36 78% 72%)" opacity="0.15"/><circle cx="452" cy="281" r="9" fill="hsl(36 78% 72%)" opacity="0.13"/><circle cx="141" cy="89" r="16" fill="hsl(36 78% 72%)" opacity="0.13"/><circle cx="312" cy="249" r="11" fill="hsl(36 78% 72%)" opacity="0.21"/><circle cx="524" cy="148" r="7" fill="hsl(36 78% 72%)" opacity="0.14"/><circle cx="278" cy="256" r="14" fill="hsl(36 78% 72%)" opacity="0.11"/><path d="M68 162h257" stroke="hsl(354 72% 61%)" stroke-width="1" opacity=".18"/><path d="M14 170h146" stroke="hsl(354 72% 61%)" stroke-width="1" opacity=".18"/><path d="M103 216h90" stroke="hsl(354 72% 61%)" stroke-width="1" opacity=".18"/><path d="M234 77h170" stroke="hsl(354 72% 61%)" stroke-width="1" opacity=".18"/><path d="M118 301h221" stroke="hsl(354 72% 61%)" stroke-width="1" opacity=".18"/>
-  <path d="M0 300 640 210v150H0z" fill="hsl(354 72% 61%)" opacity=".08"/>
-  <g>
-          <path d="M205 286V174c0-74 90-74 90 0v112" fill="none" stroke="hsl(354 72% 61%)" stroke-width="12"/>
-          <path d="M232 286V181c0-43 36-43 36 0v105" fill="none" stroke="hsl(36 78% 72%)" stroke-width="6"/>
-          <rect x="176" y="278" width="148" height="16" rx="8" fill="hsl(354 72% 61%)"/>
-          <rect x="185" y="150" width="18" height="128" fill="hsl(354 72% 61%)" opacity=".75"/>
-          <rect x="297" y="150" width="18" height="128" fill="hsl(354 72% 61%)" opacity=".75"/>
-          <path d="M165 318h170" stroke="hsl(36 78% 72%)" stroke-width="5" opacity=".65"/>
-        </g>
-  <text x="34" y="42" fill="hsl(36 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
-  <text x="34" y="334" fill="hsl(354 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · MONUMENT</text>
-</svg>
+<title id="title">Banys Àrabs de Girona</title><desc id="desc">Il·lustració vectorial conceptual de Banys Àrabs de Girona, inspirada en banys.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#243b52"/><stop offset="1" stop-color="#101a27"/></linearGradient></defs>
+<rect width="640" height="360" rx="24" fill="url(#bg)"/><circle cx="293" cy="260" r="3" fill="#d7b27a" opacity="0.11"/><circle cx="171" cy="266" r="6" fill="#d7b27a" opacity="0.03"/><circle cx="481" cy="87" r="7" fill="#d7b27a" opacity="0.15"/><circle cx="411" cy="183" r="5" fill="#d7b27a" opacity="0.07"/><circle cx="56" cy="69" r="10" fill="#d7b27a" opacity="0.15"/><circle cx="416" cy="142" r="14" fill="#d7b27a" opacity="0.10"/><circle cx="479" cy="133" r="4" fill="#d7b27a" opacity="0.21"/><circle cx="99" cy="179" r="14" fill="#d7b27a" opacity="0.03"/><circle cx="93" cy="285" r="3" fill="#d7b27a" opacity="0.08"/><circle cx="325" cy="212" r="14" fill="#d7b27a" opacity="0.05"/><path d="M219 103h144" stroke="#e4b06f" stroke-width="1" opacity=".16"/><path d="M179 161h151" stroke="#e4b06f" stroke-width="1" opacity=".16"/><path d="M173 298h255" stroke="#e4b06f" stroke-width="1" opacity=".16"/><path d="M89 99h130" stroke="#e4b06f" stroke-width="1" opacity=".16"/><path d="M195 293h256" stroke="#e4b06f" stroke-width="1" opacity=".16"/><path d="M0 290 70 250 130 270 220 220 300 280 390 240 470 270 550 220 640 265V360H0Z" fill="#d7b27a" opacity=".10"/><path d="M0 325 130 260 240 310 370 255 510 295 640 265V360H0Z" fill="#d7b27a" opacity=".12"/><path d="M110 300V180h420v120" fill="#d8c5a4" opacity=".72"/><path d="M120 185q200-95 400 0" fill="none" stroke="#e9d4ae" stroke-width="12"/><path d="M145 300v-65a28 28 0 0 1 56 0v65z" fill="#183a50" stroke="#e9d4ae" stroke-width="7"/><path d="M235 300v-65a28 28 0 0 1 56 0v65z" fill="#183a50" stroke="#e9d4ae" stroke-width="7"/><path d="M325 300v-65a28 28 0 0 1 56 0v65z" fill="#183a50" stroke="#e9d4ae" stroke-width="7"/><path d="M415 300v-65a28 28 0 0 1 56 0v65z" fill="#183a50" stroke="#e9d4ae" stroke-width="7"/><path d="M120 315h400" stroke="#7ad4cb" stroke-width="8" opacity=".8"/>
+<path d="M0 300 640 210v150H0z" fill="#e4b06f" opacity=".06"/>
+<text x="34" y="42" fill="#efe0bd" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+<text x="34" y="334" fill="#efe0bd" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · MONUMENT</text></svg>

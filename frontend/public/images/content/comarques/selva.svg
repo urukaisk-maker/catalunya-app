@@ -1,22 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
-  <title id="title">Selva</title>
-  <desc id="desc">Il·lustració conceptual de Selva per a l'Explorador de Catalunya.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="hsl(41 42% 11%)"/>
-      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
-    </linearGradient>
-  </defs>
-  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
-  <circle cx="253" cy="301" r="3" fill="hsl(238 78% 72%)" opacity="0.03"/><circle cx="369" cy="71" r="10" fill="hsl(238 78% 72%)" opacity="0.06"/><circle cx="484" cy="243" r="3" fill="hsl(238 78% 72%)" opacity="0.12"/><circle cx="107" cy="143" r="12" fill="hsl(238 78% 72%)" opacity="0.07"/><circle cx="152" cy="296" r="4" fill="hsl(238 78% 72%)" opacity="0.04"/><circle cx="169" cy="58" r="7" fill="hsl(238 78% 72%)" opacity="0.19"/><circle cx="280" cy="325" r="16" fill="hsl(238 78% 72%)" opacity="0.08"/><circle cx="64" cy="83" r="8" fill="hsl(238 78% 72%)" opacity="0.18"/><circle cx="91" cy="318" r="14" fill="hsl(238 78% 72%)" opacity="0.01"/><circle cx="472" cy="119" r="3" fill="hsl(238 78% 72%)" opacity="0.20"/><path d="M191 301h169" stroke="hsl(196 72% 61%)" stroke-width="1" opacity=".18"/><path d="M43 188h105" stroke="hsl(196 72% 61%)" stroke-width="1" opacity=".18"/><path d="M32 278h196" stroke="hsl(196 72% 61%)" stroke-width="1" opacity=".18"/><path d="M210 276h178" stroke="hsl(196 72% 61%)" stroke-width="1" opacity=".18"/><path d="M109 254h282" stroke="hsl(196 72% 61%)" stroke-width="1" opacity=".18"/>
-  <path d="M0 300 640 210v150H0z" fill="hsl(196 72% 61%)" opacity=".08"/>
-  <g>
-          <path d="M185 102 290 74l113 45 44 103-81 78-135-18-73-86z" fill="hsl(196 72% 61%)" opacity=".22" stroke="hsl(196 72% 61%)" stroke-width="5"/>
-          <path d="M226 131 307 112l70 29 25 66-53 48-88-11-46-54z" fill="none" stroke="hsl(238 78% 72%)" stroke-width="4" stroke-dasharray="8 8"/>
-          <circle cx="290" cy="176" r="12" fill="hsl(238 78% 72%)"/>
-          <circle cx="355" cy="214" r="8" fill="hsl(196 72% 61%)"/>
-          <circle cx="240" cy="235" r="8" fill="hsl(196 72% 61%)"/>
-        </g>
-  <text x="34" y="42" fill="hsl(238 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
-  <text x="34" y="334" fill="hsl(196 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text>
-</svg>
+<title id="title">Selva</title><desc id="desc">Il·lustració vectorial conceptual de Selva, inspirada en bosc.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#163c32"/><stop offset="1" stop-color="#101a27"/></linearGradient></defs>
+<rect width="640" height="360" rx="24" fill="url(#bg)"/><circle cx="473" cy="115" r="10" fill="#62a56a" opacity="0.14"/><circle cx="137" cy="309" r="7" fill="#62a56a" opacity="0.13"/><circle cx="190" cy="277" r="8" fill="#62a56a" opacity="0.17"/><circle cx="188" cy="267" r="8" fill="#62a56a" opacity="0.19"/><circle cx="543" cy="145" r="7" fill="#62a56a" opacity="0.04"/><circle cx="342" cy="195" r="12" fill="#62a56a" opacity="0.17"/><circle cx="420" cy="112" r="12" fill="#62a56a" opacity="0.16"/><circle cx="535" cy="320" r="13" fill="#62a56a" opacity="0.21"/><circle cx="562" cy="305" r="6" fill="#62a56a" opacity="0.19"/><circle cx="208" cy="104" r="12" fill="#62a56a" opacity="0.20"/><path d="M239 281h184" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M157 128h148" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M110 319h256" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M221 188h186" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M187 205h205" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M0 275 70 235 130 255 220 205 300 265 390 225 470 255 550 205 640 250V360H0Z" fill="#62a56a" opacity=".10"/><path d="M0 310 130 245 240 295 370 240 510 280 640 250V360H0Z" fill="#62a56a" opacity=".12"/><path d="M140 280v-70" stroke="#b18a5e" stroke-width="7"/><path d="M100 220l40-85 40 85zM108 250l32-80 32 80z" fill="#6fa86a" opacity=".8"/><path d="M260 280v-70" stroke="#b18a5e" stroke-width="7"/><path d="M220 220l40-85 40 85zM228 250l32-80 32 80z" fill="#6fa86a" opacity=".8"/><path d="M380 280v-70" stroke="#b18a5e" stroke-width="7"/><path d="M340 220l40-85 40 85zM348 250l32-80 32 80z" fill="#6fa86a" opacity=".8"/><path d="M500 280v-70" stroke="#b18a5e" stroke-width="7"/><path d="M460 220l40-85 40 85zM468 250l32-80 32 80z" fill="#6fa86a" opacity=".8"/>
+<path d="M0 300 640 210v150H0z" fill="#5cd1c1" opacity=".06"/>
+<text x="34" y="42" fill="#e0bc76" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+<text x="34" y="334" fill="#e0bc76" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text></svg>

@@ -1,22 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
-  <title id="title">Maresme</title>
-  <desc id="desc">Il·lustració conceptual de Maresme per a l'Explorador de Catalunya.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="hsl(37 42% 11%)"/>
-      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
-    </linearGradient>
-  </defs>
-  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
-  <circle cx="193" cy="308" r="15" fill="hsl(234 78% 72%)" opacity="0.04"/><circle cx="223" cy="189" r="7" fill="hsl(234 78% 72%)" opacity="0.10"/><circle cx="239" cy="41" r="3" fill="hsl(234 78% 72%)" opacity="0.23"/><circle cx="49" cy="212" r="3" fill="hsl(234 78% 72%)" opacity="0.16"/><circle cx="285" cy="302" r="11" fill="hsl(234 78% 72%)" opacity="0.18"/><circle cx="372" cy="276" r="16" fill="hsl(234 78% 72%)" opacity="0.00"/><circle cx="273" cy="253" r="10" fill="hsl(234 78% 72%)" opacity="0.14"/><circle cx="554" cy="178" r="13" fill="hsl(234 78% 72%)" opacity="0.22"/><circle cx="42" cy="172" r="9" fill="hsl(234 78% 72%)" opacity="0.07"/><circle cx="58" cy="53" r="10" fill="hsl(234 78% 72%)" opacity="0.17"/><path d="M47 163h157" stroke="hsl(192 72% 61%)" stroke-width="1" opacity=".18"/><path d="M53 128h118" stroke="hsl(192 72% 61%)" stroke-width="1" opacity=".18"/><path d="M27 123h181" stroke="hsl(192 72% 61%)" stroke-width="1" opacity=".18"/><path d="M204 136h300" stroke="hsl(192 72% 61%)" stroke-width="1" opacity=".18"/><path d="M139 194h198" stroke="hsl(192 72% 61%)" stroke-width="1" opacity=".18"/>
-  <path d="M0 300 640 210v150H0z" fill="hsl(192 72% 61%)" opacity=".08"/>
-  <g>
-          <path d="M185 102 290 74l113 45 44 103-81 78-135-18-73-86z" fill="hsl(192 72% 61%)" opacity=".22" stroke="hsl(192 72% 61%)" stroke-width="5"/>
-          <path d="M226 131 307 112l70 29 25 66-53 48-88-11-46-54z" fill="none" stroke="hsl(234 78% 72%)" stroke-width="4" stroke-dasharray="8 8"/>
-          <circle cx="290" cy="176" r="12" fill="hsl(234 78% 72%)"/>
-          <circle cx="355" cy="214" r="8" fill="hsl(192 72% 61%)"/>
-          <circle cx="240" cy="235" r="8" fill="hsl(192 72% 61%)"/>
-        </g>
-  <text x="34" y="42" fill="hsl(234 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
-  <text x="34" y="334" fill="hsl(192 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text>
-</svg>
+<title id="title">Maresme</title><desc id="desc">Il·lustració vectorial conceptual de Maresme, inspirada en costa.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#075c78"/><stop offset="1" stop-color="#101a27"/></linearGradient></defs>
+<rect width="640" height="360" rx="24" fill="url(#bg)"/><circle cx="230" cy="148" r="11" fill="#26c6c0" opacity="0.12"/><circle cx="200" cy="233" r="8" fill="#26c6c0" opacity="0.13"/><circle cx="51" cy="209" r="6" fill="#26c6c0" opacity="0.07"/><circle cx="75" cy="271" r="9" fill="#26c6c0" opacity="0.02"/><circle cx="406" cy="254" r="6" fill="#26c6c0" opacity="0.00"/><circle cx="328" cy="69" r="3" fill="#26c6c0" opacity="0.05"/><circle cx="361" cy="251" r="4" fill="#26c6c0" opacity="0.08"/><circle cx="139" cy="269" r="11" fill="#26c6c0" opacity="0.12"/><circle cx="582" cy="59" r="3" fill="#26c6c0" opacity="0.19"/><circle cx="134" cy="286" r="3" fill="#26c6c0" opacity="0.20"/><path d="M201 156h155" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M137 233h143" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M210 71h288" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M174 233h277" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M119 240h144" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M0 275 70 235 130 255 220 205 300 265 390 225 470 255 550 205 640 250V360H0Z" fill="#26c6c0" opacity=".10"/><path d="M0 310 130 245 240 295 370 240 510 280 640 250V360H0Z" fill="#26c6c0" opacity=".12"/><path d="M0 260q160-38 320 0t320 0v100H0z" fill="#1aa8b3" opacity=".38"/><path d="M0 290q150-28 300 0t340 0" fill="none" stroke="#8ae3df" stroke-width="3" opacity=".7"/><path d="M0 275q95-60 180 0t160 0 170 0 130 0" fill="none" stroke="#e7d8b7" stroke-width="6" opacity=".7"/><circle cx="520" cy="125" r="27" fill="none" stroke="#26c6c0" stroke-width="2" opacity=".8"/><circle cx="520" cy="125" r="17" fill="#26c6c0" opacity=".8"/><path d="M100 245l28-90 30 90z" fill="#b8d0b0" opacity=".8"/><path d="M140 245l30-115 34 115z" fill="#82ad91" opacity=".9"/>
+<path d="M0 300 640 210v150H0z" fill="#5cd1c1" opacity=".06"/>
+<text x="34" y="42" fill="#f2d5a0" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+<text x="34" y="334" fill="#f2d5a0" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text></svg>

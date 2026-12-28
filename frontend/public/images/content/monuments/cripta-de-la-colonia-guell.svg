@@ -1,23 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
-  <title id="title">Cripta de la Colònia Güell</title>
-  <desc id="desc">Il·lustració conceptual de Cripta de la Colònia Güell per a l'Explorador de Catalunya.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="hsl(223 42% 11%)"/>
-      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
-    </linearGradient>
-  </defs>
-  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
-  <circle cx="65" cy="144" r="11" fill="hsl(60 78% 72%)" opacity="0.09"/><circle cx="141" cy="145" r="7" fill="hsl(60 78% 72%)" opacity="0.11"/><circle cx="85" cy="77" r="12" fill="hsl(60 78% 72%)" opacity="0.06"/><circle cx="486" cy="234" r="8" fill="hsl(60 78% 72%)" opacity="0.08"/><circle cx="323" cy="168" r="14" fill="hsl(60 78% 72%)" opacity="0.01"/><circle cx="177" cy="306" r="13" fill="hsl(60 78% 72%)" opacity="0.18"/><circle cx="110" cy="39" r="9" fill="hsl(60 78% 72%)" opacity="0.17"/><circle cx="439" cy="77" r="5" fill="hsl(60 78% 72%)" opacity="0.21"/><circle cx="508" cy="202" r="4" fill="hsl(60 78% 72%)" opacity="0.19"/><circle cx="404" cy="94" r="15" fill="hsl(60 78% 72%)" opacity="0.03"/><path d="M127 267h173" stroke="hsl(18 72% 61%)" stroke-width="1" opacity=".18"/><path d="M49 169h201" stroke="hsl(18 72% 61%)" stroke-width="1" opacity=".18"/><path d="M30 102h117" stroke="hsl(18 72% 61%)" stroke-width="1" opacity=".18"/><path d="M5 142h281" stroke="hsl(18 72% 61%)" stroke-width="1" opacity=".18"/><path d="M199 58h249" stroke="hsl(18 72% 61%)" stroke-width="1" opacity=".18"/>
-  <path d="M0 300 640 210v150H0z" fill="hsl(18 72% 61%)" opacity=".08"/>
-  <g>
-          <path d="M205 286V174c0-74 90-74 90 0v112" fill="none" stroke="hsl(18 72% 61%)" stroke-width="12"/>
-          <path d="M232 286V181c0-43 36-43 36 0v105" fill="none" stroke="hsl(60 78% 72%)" stroke-width="6"/>
-          <rect x="176" y="278" width="148" height="16" rx="8" fill="hsl(18 72% 61%)"/>
-          <rect x="185" y="150" width="18" height="128" fill="hsl(18 72% 61%)" opacity=".75"/>
-          <rect x="297" y="150" width="18" height="128" fill="hsl(18 72% 61%)" opacity=".75"/>
-          <path d="M165 318h170" stroke="hsl(60 78% 72%)" stroke-width="5" opacity=".65"/>
-        </g>
-  <text x="34" y="42" fill="hsl(60 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
-  <text x="34" y="334" fill="hsl(18 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · MONUMENT</text>
-</svg>
+<title id="title">Cripta de la Colònia Güell</title><desc id="desc">Il·lustració vectorial conceptual de Cripta de la Colònia Güell, inspirada en cripta.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#243b52"/><stop offset="1" stop-color="#101a27"/></linearGradient></defs>
+<rect width="640" height="360" rx="24" fill="url(#bg)"/><circle cx="207" cy="129" r="13" fill="#d7b27a" opacity="0.13"/><circle cx="500" cy="289" r="9" fill="#d7b27a" opacity="0.13"/><circle cx="42" cy="59" r="5" fill="#d7b27a" opacity="0.01"/><circle cx="64" cy="316" r="4" fill="#d7b27a" opacity="0.03"/><circle cx="225" cy="218" r="9" fill="#d7b27a" opacity="0.05"/><circle cx="164" cy="88" r="9" fill="#d7b27a" opacity="0.08"/><circle cx="493" cy="306" r="11" fill="#d7b27a" opacity="0.20"/><circle cx="594" cy="134" r="3" fill="#d7b27a" opacity="0.04"/><circle cx="552" cy="214" r="12" fill="#d7b27a" opacity="0.17"/><circle cx="134" cy="102" r="4" fill="#d7b27a" opacity="0.18"/><path d="M237 64h294" stroke="#e4b06f" stroke-width="1" opacity=".16"/><path d="M176 181h102" stroke="#e4b06f" stroke-width="1" opacity=".16"/><path d="M155 50h122" stroke="#e4b06f" stroke-width="1" opacity=".16"/><path d="M148 243h176" stroke="#e4b06f" stroke-width="1" opacity=".16"/><path d="M51 297h137" stroke="#e4b06f" stroke-width="1" opacity=".16"/><path d="M0 290 70 250 130 270 220 220 300 280 390 240 470 270 550 220 640 265V360H0Z" fill="#d7b27a" opacity=".10"/><path d="M0 325 130 260 240 310 370 255 510 295 640 265V360H0Z" fill="#d7b27a" opacity=".12"/><path d="M140 300V195q0-110 180-110t180 110v105" fill="#c7b28d" opacity=".7"/><path d="M190 300V195q0-70 130-70t130 70v105" fill="#18384a" stroke="#e1d0ae" stroke-width="8"/><path d="M235 300v-70" stroke="#e1d0ae" stroke-width="9"/><path d="M215 230q20-25 40 0" fill="none" stroke="#e1d0ae" stroke-width="7"/><path d="M320 300v-70" stroke="#e1d0ae" stroke-width="9"/><path d="M300 230q20-25 40 0" fill="none" stroke="#e1d0ae" stroke-width="7"/><path d="M405 300v-70" stroke="#e1d0ae" stroke-width="9"/><path d="M385 230q20-25 40 0" fill="none" stroke="#e1d0ae" stroke-width="7"/>
+<path d="M0 300 640 210v150H0z" fill="#e4b06f" opacity=".06"/>
+<text x="34" y="42" fill="#efe0bd" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+<text x="34" y="334" fill="#efe0bd" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · MONUMENT</text></svg>

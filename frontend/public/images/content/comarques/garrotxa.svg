@@ -1,22 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
-  <title id="title">Garrotxa</title>
-  <desc id="desc">Il·lustració conceptual de Garrotxa per a l'Explorador de Catalunya.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="hsl(33 42% 11%)"/>
-      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
-    </linearGradient>
-  </defs>
-  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
-  <circle cx="131" cy="168" r="12" fill="hsl(230 78% 72%)" opacity="0.04"/><circle cx="96" cy="157" r="8" fill="hsl(230 78% 72%)" opacity="0.13"/><circle cx="410" cy="149" r="13" fill="hsl(230 78% 72%)" opacity="0.16"/><circle cx="222" cy="155" r="12" fill="hsl(230 78% 72%)" opacity="0.25"/><circle cx="392" cy="168" r="5" fill="hsl(230 78% 72%)" opacity="0.02"/><circle cx="329" cy="217" r="13" fill="hsl(230 78% 72%)" opacity="0.01"/><circle cx="479" cy="149" r="5" fill="hsl(230 78% 72%)" opacity="0.04"/><circle cx="464" cy="202" r="13" fill="hsl(230 78% 72%)" opacity="0.00"/><circle cx="596" cy="280" r="6" fill="hsl(230 78% 72%)" opacity="0.15"/><circle cx="425" cy="119" r="4" fill="hsl(230 78% 72%)" opacity="0.06"/><path d="M214 257h210" stroke="hsl(188 72% 61%)" stroke-width="1" opacity=".18"/><path d="M167 244h97" stroke="hsl(188 72% 61%)" stroke-width="1" opacity=".18"/><path d="M248 99h173" stroke="hsl(188 72% 61%)" stroke-width="1" opacity=".18"/><path d="M230 158h223" stroke="hsl(188 72% 61%)" stroke-width="1" opacity=".18"/><path d="M84 81h148" stroke="hsl(188 72% 61%)" stroke-width="1" opacity=".18"/>
-  <path d="M0 300 640 210v150H0z" fill="hsl(188 72% 61%)" opacity=".08"/>
-  <g>
-          <path d="M185 102 290 74l113 45 44 103-81 78-135-18-73-86z" fill="hsl(188 72% 61%)" opacity=".22" stroke="hsl(188 72% 61%)" stroke-width="5"/>
-          <path d="M226 131 307 112l70 29 25 66-53 48-88-11-46-54z" fill="none" stroke="hsl(230 78% 72%)" stroke-width="4" stroke-dasharray="8 8"/>
-          <circle cx="290" cy="176" r="12" fill="hsl(230 78% 72%)"/>
-          <circle cx="355" cy="214" r="8" fill="hsl(188 72% 61%)"/>
-          <circle cx="240" cy="235" r="8" fill="hsl(188 72% 61%)"/>
-        </g>
-  <text x="34" y="42" fill="hsl(230 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
-  <text x="34" y="334" fill="hsl(188 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text>
-</svg>
+<title id="title">Garrotxa</title><desc id="desc">Il·lustració vectorial conceptual de Garrotxa, inspirada en volca.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#173d38"/><stop offset="1" stop-color="#101a27"/></linearGradient></defs>
+<rect width="640" height="360" rx="24" fill="url(#bg)"/><circle cx="338" cy="87" r="7" fill="#7daa65" opacity="0.22"/><circle cx="526" cy="321" r="8" fill="#7daa65" opacity="0.06"/><circle cx="244" cy="284" r="9" fill="#7daa65" opacity="0.13"/><circle cx="53" cy="77" r="3" fill="#7daa65" opacity="0.21"/><circle cx="292" cy="298" r="10" fill="#7daa65" opacity="0.21"/><circle cx="435" cy="88" r="14" fill="#7daa65" opacity="0.21"/><circle cx="546" cy="203" r="8" fill="#7daa65" opacity="0.16"/><circle cx="591" cy="178" r="3" fill="#7daa65" opacity="0.04"/><circle cx="352" cy="131" r="13" fill="#7daa65" opacity="0.00"/><circle cx="528" cy="189" r="14" fill="#7daa65" opacity="0.12"/><path d="M88 56h257" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M39 208h194" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M107 174h132" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M218 76h160" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M56 203h200" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M0 275 70 235 130 255 220 205 300 265 390 225 470 255 550 205 640 250V360H0Z" fill="#7daa65" opacity=".10"/><path d="M0 310 130 245 240 295 370 240 510 280 640 250V360H0Z" fill="#7daa65" opacity=".12"/><path d="M80 285l150-145 145 145z" fill="#6fa269" opacity=".7"/><path d="M210 165l45-22 40 26-35 17z" fill="#d1ad68" opacity=".85"/><path d="M170 230q50-20 100 0" fill="none" stroke="#e4d9af" stroke-width="4" opacity=".6"/>
+<path d="M0 300 640 210v150H0z" fill="#5cd1c1" opacity=".06"/>
+<text x="34" y="42" fill="#e3bd7a" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+<text x="34" y="334" fill="#e3bd7a" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text></svg>

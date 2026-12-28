@@ -1,22 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
-  <title id="title">Pallars Sobirà</title>
-  <desc id="desc">Il·lustració conceptual de Pallars Sobirà per a l'Explorador de Catalunya.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="hsl(41 42% 11%)"/>
-      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
-    </linearGradient>
-  </defs>
-  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
-  <circle cx="206" cy="322" r="10" fill="hsl(238 78% 72%)" opacity="0.11"/><circle cx="343" cy="161" r="8" fill="hsl(238 78% 72%)" opacity="0.09"/><circle cx="290" cy="307" r="5" fill="hsl(238 78% 72%)" opacity="0.07"/><circle cx="328" cy="244" r="14" fill="hsl(238 78% 72%)" opacity="0.05"/><circle cx="293" cy="312" r="14" fill="hsl(238 78% 72%)" opacity="0.12"/><circle cx="317" cy="58" r="11" fill="hsl(238 78% 72%)" opacity="0.18"/><circle cx="84" cy="108" r="12" fill="hsl(238 78% 72%)" opacity="0.14"/><circle cx="125" cy="230" r="13" fill="hsl(238 78% 72%)" opacity="0.25"/><circle cx="61" cy="51" r="3" fill="hsl(238 78% 72%)" opacity="0.12"/><circle cx="348" cy="194" r="4" fill="hsl(238 78% 72%)" opacity="0.19"/><path d="M123 86h255" stroke="hsl(196 72% 61%)" stroke-width="1" opacity=".18"/><path d="M6 217h295" stroke="hsl(196 72% 61%)" stroke-width="1" opacity=".18"/><path d="M210 142h147" stroke="hsl(196 72% 61%)" stroke-width="1" opacity=".18"/><path d="M211 222h122" stroke="hsl(196 72% 61%)" stroke-width="1" opacity=".18"/><path d="M82 159h249" stroke="hsl(196 72% 61%)" stroke-width="1" opacity=".18"/>
-  <path d="M0 300 640 210v150H0z" fill="hsl(196 72% 61%)" opacity=".08"/>
-  <g>
-          <path d="M185 102 290 74l113 45 44 103-81 78-135-18-73-86z" fill="hsl(196 72% 61%)" opacity=".22" stroke="hsl(196 72% 61%)" stroke-width="5"/>
-          <path d="M226 131 307 112l70 29 25 66-53 48-88-11-46-54z" fill="none" stroke="hsl(238 78% 72%)" stroke-width="4" stroke-dasharray="8 8"/>
-          <circle cx="290" cy="176" r="12" fill="hsl(238 78% 72%)"/>
-          <circle cx="355" cy="214" r="8" fill="hsl(196 72% 61%)"/>
-          <circle cx="240" cy="235" r="8" fill="hsl(196 72% 61%)"/>
-        </g>
-  <text x="34" y="42" fill="hsl(238 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
-  <text x="34" y="334" fill="hsl(196 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text>
-</svg>
+<title id="title">Pallars Sobirà</title><desc id="desc">Il·lustració vectorial conceptual de Pallars Sobirà, inspirada en estanys.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#253f3d"/><stop offset="1" stop-color="#101a27"/></linearGradient></defs>
+<rect width="640" height="360" rx="24" fill="url(#bg)"/><circle cx="445" cy="203" r="12" fill="#88b78a" opacity="0.10"/><circle cx="330" cy="126" r="7" fill="#88b78a" opacity="0.21"/><circle cx="414" cy="196" r="11" fill="#88b78a" opacity="0.12"/><circle cx="403" cy="190" r="7" fill="#88b78a" opacity="0.09"/><circle cx="544" cy="64" r="3" fill="#88b78a" opacity="0.09"/><circle cx="345" cy="97" r="13" fill="#88b78a" opacity="0.03"/><circle cx="390" cy="289" r="12" fill="#88b78a" opacity="0.13"/><circle cx="297" cy="78" r="12" fill="#88b78a" opacity="0.08"/><circle cx="470" cy="73" r="4" fill="#88b78a" opacity="0.05"/><circle cx="143" cy="63" r="13" fill="#88b78a" opacity="0.04"/><path d="M27 246h273" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M142 197h153" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M194 303h106" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M146 199h189" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M29 224h260" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M0 310l140.0-235 140.0 235z" fill="#88b78a" opacity=".22"/><path d="M140.0 75l39.2 56.4-14-7-12 11-11-12z" fill="#f5f1df" opacity=".85"/><path d="M230 310l150.0-280 150.0 280z" fill="#88b78a" opacity=".22"/><path d="M380.0 30l42.00000000000001 67.2-14-7-12 11-11-12z" fill="#f5f1df" opacity=".85"/><path d="M460 310l115.0-190 115.0 190z" fill="#88b78a" opacity=".22"/><path d="M575.0 120l32.2 45.6-14-7-12 11-11-12z" fill="#f5f1df" opacity=".85"/><path d="M190 290q130-45 260 0v35H190z" fill="#58bfc1" opacity=".55"/>
+<path d="M0 300 640 210v150H0z" fill="#5cd1c1" opacity=".06"/>
+<text x="34" y="42" fill="#e1c994" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+<text x="34" y="334" fill="#e1c994" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text></svg>

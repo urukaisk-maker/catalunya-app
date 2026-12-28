@@ -1,22 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
-  <title id="title">Segarra</title>
-  <desc id="desc">Il·lustració conceptual de Segarra per a l'Explorador de Catalunya.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="hsl(63 42% 11%)"/>
-      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
-    </linearGradient>
-  </defs>
-  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
-  <circle cx="93" cy="314" r="4" fill="hsl(260 78% 72%)" opacity="0.07"/><circle cx="575" cy="144" r="4" fill="hsl(260 78% 72%)" opacity="0.14"/><circle cx="254" cy="232" r="11" fill="hsl(260 78% 72%)" opacity="0.15"/><circle cx="521" cy="152" r="7" fill="hsl(260 78% 72%)" opacity="0.02"/><circle cx="43" cy="294" r="16" fill="hsl(260 78% 72%)" opacity="0.19"/><circle cx="516" cy="141" r="7" fill="hsl(260 78% 72%)" opacity="0.03"/><circle cx="294" cy="320" r="6" fill="hsl(260 78% 72%)" opacity="0.10"/><circle cx="338" cy="313" r="13" fill="hsl(260 78% 72%)" opacity="0.23"/><circle cx="246" cy="88" r="3" fill="hsl(260 78% 72%)" opacity="0.16"/><circle cx="290" cy="322" r="10" fill="hsl(260 78% 72%)" opacity="0.06"/><path d="M136 296h183" stroke="hsl(218 72% 61%)" stroke-width="1" opacity=".18"/><path d="M76 250h224" stroke="hsl(218 72% 61%)" stroke-width="1" opacity=".18"/><path d="M221 57h228" stroke="hsl(218 72% 61%)" stroke-width="1" opacity=".18"/><path d="M0 47h274" stroke="hsl(218 72% 61%)" stroke-width="1" opacity=".18"/><path d="M216 49h196" stroke="hsl(218 72% 61%)" stroke-width="1" opacity=".18"/>
-  <path d="M0 300 640 210v150H0z" fill="hsl(218 72% 61%)" opacity=".08"/>
-  <g>
-          <path d="M185 102 290 74l113 45 44 103-81 78-135-18-73-86z" fill="hsl(218 72% 61%)" opacity=".22" stroke="hsl(218 72% 61%)" stroke-width="5"/>
-          <path d="M226 131 307 112l70 29 25 66-53 48-88-11-46-54z" fill="none" stroke="hsl(260 78% 72%)" stroke-width="4" stroke-dasharray="8 8"/>
-          <circle cx="290" cy="176" r="12" fill="hsl(260 78% 72%)"/>
-          <circle cx="355" cy="214" r="8" fill="hsl(218 72% 61%)"/>
-          <circle cx="240" cy="235" r="8" fill="hsl(218 72% 61%)"/>
-        </g>
-  <text x="34" y="42" fill="hsl(260 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
-  <text x="34" y="334" fill="hsl(218 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text>
-</svg>
+<title id="title">Segarra</title><desc id="desc">Il·lustració vectorial conceptual de Segarra, inspirada en cereals.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#57492c"/><stop offset="1" stop-color="#101a27"/></linearGradient></defs>
+<rect width="640" height="360" rx="24" fill="url(#bg)"/><circle cx="74" cy="85" r="9" fill="#d9b35d" opacity="0.02"/><circle cx="489" cy="316" r="5" fill="#d9b35d" opacity="0.06"/><circle cx="198" cy="103" r="8" fill="#d9b35d" opacity="0.17"/><circle cx="164" cy="276" r="11" fill="#d9b35d" opacity="0.07"/><circle cx="570" cy="235" r="10" fill="#d9b35d" opacity="0.03"/><circle cx="565" cy="225" r="10" fill="#d9b35d" opacity="0.10"/><circle cx="284" cy="64" r="10" fill="#d9b35d" opacity="0.16"/><circle cx="557" cy="169" r="13" fill="#d9b35d" opacity="0.18"/><circle cx="595" cy="107" r="10" fill="#d9b35d" opacity="0.22"/><circle cx="405" cy="308" r="12" fill="#d9b35d" opacity="0.14"/><path d="M119 53h242" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M46 216h155" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M220 187h109" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M100 90h207" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M157 55h267" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M0 275 70 235 130 255 220 205 300 265 390 225 470 255 550 205 640 250V360H0Z" fill="#d9b35d" opacity=".10"/><path d="M0 310 130 245 240 295 370 240 510 280 640 250V360H0Z" fill="#d9b35d" opacity=".12"/><path d="M140 300v-80" stroke="#b99b5f" stroke-width="4"/><ellipse cx="140" cy="205" rx="28" ry="14" fill="#b7bf70" opacity=".7" transform="rotate(-25 140 205)"/><path d="M260 300v-80" stroke="#b99b5f" stroke-width="4"/><ellipse cx="260" cy="205" rx="28" ry="14" fill="#b7bf70" opacity=".7" transform="rotate(-25 260 205)"/><path d="M380 300v-80" stroke="#b99b5f" stroke-width="4"/><ellipse cx="380" cy="205" rx="28" ry="14" fill="#b7bf70" opacity=".7" transform="rotate(-25 380 205)"/><path d="M500 300v-80" stroke="#b99b5f" stroke-width="4"/><ellipse cx="500" cy="205" rx="28" ry="14" fill="#b7bf70" opacity=".7" transform="rotate(-25 500 205)"/>
+<path d="M0 300 640 210v150H0z" fill="#5cd1c1" opacity=".06"/>
+<text x="34" y="42" fill="#f2dc9e" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+<text x="34" y="334" fill="#f2dc9e" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text></svg>

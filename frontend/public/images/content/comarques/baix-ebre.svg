@@ -1,22 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
-  <title id="title">Baix Ebre</title>
-  <desc id="desc">Il·lustració conceptual de Baix Ebre per a l'Explorador de Catalunya.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="hsl(63 42% 11%)"/>
-      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
-    </linearGradient>
-  </defs>
-  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
-  <circle cx="150" cy="261" r="9" fill="hsl(260 78% 72%)" opacity="0.14"/><circle cx="308" cy="210" r="10" fill="hsl(260 78% 72%)" opacity="0.10"/><circle cx="398" cy="190" r="8" fill="hsl(260 78% 72%)" opacity="0.06"/><circle cx="567" cy="292" r="16" fill="hsl(260 78% 72%)" opacity="0.19"/><circle cx="442" cy="273" r="16" fill="hsl(260 78% 72%)" opacity="0.15"/><circle cx="271" cy="59" r="4" fill="hsl(260 78% 72%)" opacity="0.05"/><circle cx="573" cy="62" r="8" fill="hsl(260 78% 72%)" opacity="0.02"/><circle cx="251" cy="201" r="3" fill="hsl(260 78% 72%)" opacity="0.08"/><circle cx="460" cy="261" r="6" fill="hsl(260 78% 72%)" opacity="0.14"/><circle cx="173" cy="73" r="4" fill="hsl(260 78% 72%)" opacity="0.17"/><path d="M118 66h251" stroke="hsl(218 72% 61%)" stroke-width="1" opacity=".18"/><path d="M145 268h248" stroke="hsl(218 72% 61%)" stroke-width="1" opacity=".18"/><path d="M27 298h177" stroke="hsl(218 72% 61%)" stroke-width="1" opacity=".18"/><path d="M175 152h117" stroke="hsl(218 72% 61%)" stroke-width="1" opacity=".18"/><path d="M222 148h125" stroke="hsl(218 72% 61%)" stroke-width="1" opacity=".18"/>
-  <path d="M0 300 640 210v150H0z" fill="hsl(218 72% 61%)" opacity=".08"/>
-  <g>
-          <path d="M185 102 290 74l113 45 44 103-81 78-135-18-73-86z" fill="hsl(218 72% 61%)" opacity=".22" stroke="hsl(218 72% 61%)" stroke-width="5"/>
-          <path d="M226 131 307 112l70 29 25 66-53 48-88-11-46-54z" fill="none" stroke="hsl(260 78% 72%)" stroke-width="4" stroke-dasharray="8 8"/>
-          <circle cx="290" cy="176" r="12" fill="hsl(260 78% 72%)"/>
-          <circle cx="355" cy="214" r="8" fill="hsl(218 72% 61%)"/>
-          <circle cx="240" cy="235" r="8" fill="hsl(218 72% 61%)"/>
-        </g>
-  <text x="34" y="42" fill="hsl(260 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
-  <text x="34" y="334" fill="hsl(218 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text>
-</svg>
+<title id="title">Baix Ebre</title><desc id="desc">Il·lustració vectorial conceptual de Baix Ebre, inspirada en delta.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#195a5e"/><stop offset="1" stop-color="#101a27"/></linearGradient></defs>
+<rect width="640" height="360" rx="24" fill="url(#bg)"/><circle cx="162" cy="313" r="4" fill="#62b4a0" opacity="0.04"/><circle cx="417" cy="165" r="14" fill="#62b4a0" opacity="0.19"/><circle cx="250" cy="278" r="12" fill="#62b4a0" opacity="0.11"/><circle cx="582" cy="152" r="6" fill="#62b4a0" opacity="0.06"/><circle cx="93" cy="250" r="12" fill="#62b4a0" opacity="0.14"/><circle cx="356" cy="322" r="4" fill="#62b4a0" opacity="0.02"/><circle cx="399" cy="137" r="7" fill="#62b4a0" opacity="0.17"/><circle cx="508" cy="77" r="5" fill="#62b4a0" opacity="0.05"/><circle cx="318" cy="119" r="4" fill="#62b4a0" opacity="0.17"/><circle cx="405" cy="197" r="11" fill="#62b4a0" opacity="0.00"/><path d="M189 186h226" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M64 106h119" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M113 224h134" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M18 252h149" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M50 242h225" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M0 275 70 235 130 255 220 205 300 265 390 225 470 255 550 205 640 250V360H0Z" fill="#62b4a0" opacity=".10"/><path d="M0 310 130 245 240 295 370 240 510 280 640 250V360H0Z" fill="#62b4a0" opacity=".12"/><path d="M180 150q70 50 25 100t40 110" fill="none" stroke="#72d5c7" stroke-width="22" opacity=".65"/><path d="M430 150q-50 50 0 100t-20 110" fill="none" stroke="#72d5c7" stroke-width="16" opacity=".5"/><path d="M110 280q100-35 180 0t180 0" fill="none" stroke="#e5cc91" stroke-width="4" opacity=".7"/>
+<path d="M0 300 640 210v150H0z" fill="#5cd1c1" opacity=".06"/>
+<text x="34" y="42" fill="#e9cf99" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+<text x="34" y="334" fill="#e9cf99" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text></svg>

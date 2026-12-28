@@ -1,23 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
-  <title id="title">Monestir de Sant Cugat</title>
-  <desc id="desc">Il·lustració conceptual de Monestir de Sant Cugat per a l'Explorador de Catalunya.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="hsl(207 42% 11%)"/>
-      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
-    </linearGradient>
-  </defs>
-  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
-  <circle cx="506" cy="158" r="14" fill="hsl(44 78% 72%)" opacity="0.23"/><circle cx="154" cy="218" r="15" fill="hsl(44 78% 72%)" opacity="0.03"/><circle cx="242" cy="200" r="10" fill="hsl(44 78% 72%)" opacity="0.19"/><circle cx="247" cy="103" r="11" fill="hsl(44 78% 72%)" opacity="0.19"/><circle cx="419" cy="93" r="7" fill="hsl(44 78% 72%)" opacity="0.17"/><circle cx="225" cy="173" r="7" fill="hsl(44 78% 72%)" opacity="0.08"/><circle cx="123" cy="302" r="13" fill="hsl(44 78% 72%)" opacity="0.14"/><circle cx="263" cy="68" r="16" fill="hsl(44 78% 72%)" opacity="0.21"/><circle cx="92" cy="101" r="15" fill="hsl(44 78% 72%)" opacity="0.11"/><circle cx="294" cy="316" r="10" fill="hsl(44 78% 72%)" opacity="0.10"/><path d="M211 80h99" stroke="hsl(2 72% 61%)" stroke-width="1" opacity=".18"/><path d="M83 175h158" stroke="hsl(2 72% 61%)" stroke-width="1" opacity=".18"/><path d="M238 109h196" stroke="hsl(2 72% 61%)" stroke-width="1" opacity=".18"/><path d="M41 165h255" stroke="hsl(2 72% 61%)" stroke-width="1" opacity=".18"/><path d="M124 44h208" stroke="hsl(2 72% 61%)" stroke-width="1" opacity=".18"/>
-  <path d="M0 300 640 210v150H0z" fill="hsl(2 72% 61%)" opacity=".08"/>
-  <g>
-          <path d="M205 286V174c0-74 90-74 90 0v112" fill="none" stroke="hsl(2 72% 61%)" stroke-width="12"/>
-          <path d="M232 286V181c0-43 36-43 36 0v105" fill="none" stroke="hsl(44 78% 72%)" stroke-width="6"/>
-          <rect x="176" y="278" width="148" height="16" rx="8" fill="hsl(2 72% 61%)"/>
-          <rect x="185" y="150" width="18" height="128" fill="hsl(2 72% 61%)" opacity=".75"/>
-          <rect x="297" y="150" width="18" height="128" fill="hsl(2 72% 61%)" opacity=".75"/>
-          <path d="M165 318h170" stroke="hsl(44 78% 72%)" stroke-width="5" opacity=".65"/>
-        </g>
-  <text x="34" y="42" fill="hsl(44 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
-  <text x="34" y="334" fill="hsl(2 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · MONUMENT</text>
-</svg>
+<title id="title">Monestir de Sant Cugat</title><desc id="desc">Il·lustració vectorial conceptual de Monestir de Sant Cugat, inspirada en santcugat.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#243b52"/><stop offset="1" stop-color="#101a27"/></linearGradient></defs>
+<rect width="640" height="360" rx="24" fill="url(#bg)"/><circle cx="171" cy="90" r="9" fill="#d7b27a" opacity="0.11"/><circle cx="578" cy="95" r="4" fill="#d7b27a" opacity="0.18"/><circle cx="430" cy="82" r="11" fill="#d7b27a" opacity="0.16"/><circle cx="406" cy="86" r="5" fill="#d7b27a" opacity="0.09"/><circle cx="294" cy="151" r="13" fill="#d7b27a" opacity="0.14"/><circle cx="268" cy="261" r="13" fill="#d7b27a" opacity="0.10"/><circle cx="486" cy="296" r="11" fill="#d7b27a" opacity="0.03"/><circle cx="83" cy="252" r="10" fill="#d7b27a" opacity="0.16"/><circle cx="68" cy="140" r="13" fill="#d7b27a" opacity="0.16"/><circle cx="421" cy="202" r="10" fill="#d7b27a" opacity="0.11"/><path d="M97 214h134" stroke="#e4b06f" stroke-width="1" opacity=".16"/><path d="M139 212h143" stroke="#e4b06f" stroke-width="1" opacity=".16"/><path d="M164 72h210" stroke="#e4b06f" stroke-width="1" opacity=".16"/><path d="M199 225h213" stroke="#e4b06f" stroke-width="1" opacity=".16"/><path d="M76 119h105" stroke="#e4b06f" stroke-width="1" opacity=".16"/><path d="M0 290 70 250 130 270 220 220 300 280 390 240 470 270 550 220 640 265V360H0Z" fill="#d7b27a" opacity=".10"/><path d="M0 325 130 260 240 310 370 255 510 295 640 265V360H0Z" fill="#d7b27a" opacity=".12"/><path d="M130 300V180h380v120" fill="#d0bf9e" opacity=".72"/><path d="M110 180l210-115 210 115z" fill="#c0956c" opacity=".85"/><path d="M156.0 280v-61.0a29.0 29.0 0 0 1 58 0v61.0z" fill="#e6d2ad" opacity=".85"/><path d="M169.05 280v-74.05a15.950000000000001 15.950000000000001 0 0 1 31.900000000000002 0v74.05z" fill="#173448" opacity=".9"/><path d="M236.0 280v-61.0a29.0 29.0 0 0 1 58 0v61.0z" fill="#e6d2ad" opacity=".85"/><path d="M249.05 280v-74.05a15.950000000000001 15.950000000000001 0 0 1 31.900000000000002 0v74.05z" fill="#173448" opacity=".9"/><path d="M316.0 280v-61.0a29.0 29.0 0 0 1 58 0v61.0z" fill="#e6d2ad" opacity=".85"/><path d="M329.05 280v-74.05a15.950000000000001 15.950000000000001 0 0 1 31.900000000000002 0v74.05z" fill="#173448" opacity=".9"/><path d="M396.0 280v-61.0a29.0 29.0 0 0 1 58 0v61.0z" fill="#e6d2ad" opacity=".85"/><path d="M409.05 280v-74.05a15.950000000000001 15.950000000000001 0 0 1 31.900000000000002 0v74.05z" fill="#173448" opacity=".9"/><path d="M130 300h380" stroke="#e4d3b2" stroke-width="10"/>
+<path d="M0 300 640 210v150H0z" fill="#e4b06f" opacity=".06"/>
+<text x="34" y="42" fill="#efe0bd" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+<text x="34" y="334" fill="#efe0bd" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · MONUMENT</text></svg>

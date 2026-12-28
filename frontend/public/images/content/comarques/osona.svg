@@ -1,22 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
-  <title id="title">Osona</title>
-  <desc id="desc">Il·lustració conceptual de Osona per a l'Explorador de Catalunya.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="hsl(62 42% 11%)"/>
-      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
-    </linearGradient>
-  </defs>
-  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
-  <circle cx="461" cy="54" r="7" fill="hsl(259 78% 72%)" opacity="0.09"/><circle cx="596" cy="125" r="4" fill="hsl(259 78% 72%)" opacity="0.22"/><circle cx="174" cy="35" r="10" fill="hsl(259 78% 72%)" opacity="0.06"/><circle cx="261" cy="289" r="15" fill="hsl(259 78% 72%)" opacity="0.14"/><circle cx="264" cy="324" r="15" fill="hsl(259 78% 72%)" opacity="0.21"/><circle cx="276" cy="253" r="12" fill="hsl(259 78% 72%)" opacity="0.16"/><circle cx="40" cy="313" r="12" fill="hsl(259 78% 72%)" opacity="0.11"/><circle cx="90" cy="241" r="3" fill="hsl(259 78% 72%)" opacity="0.09"/><circle cx="406" cy="157" r="15" fill="hsl(259 78% 72%)" opacity="0.05"/><circle cx="540" cy="60" r="8" fill="hsl(259 78% 72%)" opacity="0.23"/><path d="M44 217h283" stroke="hsl(217 72% 61%)" stroke-width="1" opacity=".18"/><path d="M189 245h211" stroke="hsl(217 72% 61%)" stroke-width="1" opacity=".18"/><path d="M8 198h245" stroke="hsl(217 72% 61%)" stroke-width="1" opacity=".18"/><path d="M38 72h173" stroke="hsl(217 72% 61%)" stroke-width="1" opacity=".18"/><path d="M153 227h200" stroke="hsl(217 72% 61%)" stroke-width="1" opacity=".18"/>
-  <path d="M0 300 640 210v150H0z" fill="hsl(217 72% 61%)" opacity=".08"/>
-  <g>
-          <path d="M185 102 290 74l113 45 44 103-81 78-135-18-73-86z" fill="hsl(217 72% 61%)" opacity=".22" stroke="hsl(217 72% 61%)" stroke-width="5"/>
-          <path d="M226 131 307 112l70 29 25 66-53 48-88-11-46-54z" fill="none" stroke="hsl(259 78% 72%)" stroke-width="4" stroke-dasharray="8 8"/>
-          <circle cx="290" cy="176" r="12" fill="hsl(259 78% 72%)"/>
-          <circle cx="355" cy="214" r="8" fill="hsl(217 72% 61%)"/>
-          <circle cx="240" cy="235" r="8" fill="hsl(217 72% 61%)"/>
-        </g>
-  <text x="34" y="42" fill="hsl(259 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
-  <text x="34" y="334" fill="hsl(217 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text>
-</svg>
+<title id="title">Osona</title><desc id="desc">Il·lustració vectorial conceptual de Osona, inspirada en porc.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#54323c"/><stop offset="1" stop-color="#101a27"/></linearGradient></defs>
+<rect width="640" height="360" rx="24" fill="url(#bg)"/><circle cx="279" cy="125" r="3" fill="#e9a16b" opacity="0.17"/><circle cx="399" cy="145" r="7" fill="#e9a16b" opacity="0.09"/><circle cx="365" cy="148" r="6" fill="#e9a16b" opacity="0.15"/><circle cx="91" cy="144" r="12" fill="#e9a16b" opacity="0.11"/><circle cx="297" cy="91" r="12" fill="#e9a16b" opacity="0.07"/><circle cx="487" cy="206" r="4" fill="#e9a16b" opacity="0.00"/><circle cx="338" cy="140" r="8" fill="#e9a16b" opacity="0.06"/><circle cx="175" cy="187" r="12" fill="#e9a16b" opacity="0.00"/><circle cx="460" cy="144" r="6" fill="#e9a16b" opacity="0.17"/><circle cx="113" cy="199" r="5" fill="#e9a16b" opacity="0.16"/><path d="M165 102h259" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M233 62h177" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M163 263h146" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M132 67h147" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M202 254h167" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M0 275 70 235 130 255 220 205 300 265 390 225 470 255 550 205 640 250V360H0Z" fill="#e9a16b" opacity=".10"/><path d="M0 310 130 245 240 295 370 240 510 280 640 250V360H0Z" fill="#e9a16b" opacity=".12"/><ellipse cx="310" cy="230" rx="105" ry="60" fill="#d99a76" opacity=".8"/><circle cx="410" cy="220" r="50" fill="#d99a76"/><circle cx="390" cy="205" r="8" fill="#25313b"/><path d="M425 200l30-30 8 45m-160 20-45-30" fill="none" stroke="#d99a76" stroke-width="18"/>
+<path d="M0 300 640 210v150H0z" fill="#5cd1c1" opacity=".06"/>
+<text x="34" y="42" fill="#e2cf97" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+<text x="34" y="334" fill="#e2cf97" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text></svg>

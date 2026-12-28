@@ -1,22 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
-  <title id="title">Alt Penedès</title>
-  <desc id="desc">Il·lustració conceptual de Alt Penedès per a l'Explorador de Catalunya.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="hsl(50 42% 11%)"/>
-      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
-    </linearGradient>
-  </defs>
-  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
-  <circle cx="122" cy="213" r="8" fill="hsl(247 78% 72%)" opacity="0.16"/><circle cx="185" cy="195" r="12" fill="hsl(247 78% 72%)" opacity="0.18"/><circle cx="483" cy="295" r="7" fill="hsl(247 78% 72%)" opacity="0.12"/><circle cx="374" cy="253" r="15" fill="hsl(247 78% 72%)" opacity="0.14"/><circle cx="56" cy="51" r="6" fill="hsl(247 78% 72%)" opacity="0.15"/><circle cx="120" cy="119" r="12" fill="hsl(247 78% 72%)" opacity="0.19"/><circle cx="395" cy="39" r="9" fill="hsl(247 78% 72%)" opacity="0.25"/><circle cx="163" cy="65" r="8" fill="hsl(247 78% 72%)" opacity="0.03"/><circle cx="41" cy="139" r="6" fill="hsl(247 78% 72%)" opacity="0.25"/><circle cx="487" cy="64" r="14" fill="hsl(247 78% 72%)" opacity="0.13"/><path d="M124 124h261" stroke="hsl(205 72% 61%)" stroke-width="1" opacity=".18"/><path d="M3 72h165" stroke="hsl(205 72% 61%)" stroke-width="1" opacity=".18"/><path d="M103 271h225" stroke="hsl(205 72% 61%)" stroke-width="1" opacity=".18"/><path d="M101 136h90" stroke="hsl(205 72% 61%)" stroke-width="1" opacity=".18"/><path d="M120 236h226" stroke="hsl(205 72% 61%)" stroke-width="1" opacity=".18"/>
-  <path d="M0 300 640 210v150H0z" fill="hsl(205 72% 61%)" opacity=".08"/>
-  <g>
-          <path d="M185 102 290 74l113 45 44 103-81 78-135-18-73-86z" fill="hsl(205 72% 61%)" opacity=".22" stroke="hsl(205 72% 61%)" stroke-width="5"/>
-          <path d="M226 131 307 112l70 29 25 66-53 48-88-11-46-54z" fill="none" stroke="hsl(247 78% 72%)" stroke-width="4" stroke-dasharray="8 8"/>
-          <circle cx="290" cy="176" r="12" fill="hsl(247 78% 72%)"/>
-          <circle cx="355" cy="214" r="8" fill="hsl(205 72% 61%)"/>
-          <circle cx="240" cy="235" r="8" fill="hsl(205 72% 61%)"/>
-        </g>
-  <text x="34" y="42" fill="hsl(247 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
-  <text x="34" y="334" fill="hsl(205 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text>
-</svg>
+<title id="title">Alt Penedès</title><desc id="desc">Il·lustració vectorial conceptual de Alt Penedès, inspirada en vinyes.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#51264a"/><stop offset="1" stop-color="#101a27"/></linearGradient></defs>
+<rect width="640" height="360" rx="24" fill="url(#bg)"/><circle cx="419" cy="222" r="3" fill="#d88c57" opacity="0.04"/><circle cx="65" cy="308" r="8" fill="#d88c57" opacity="0.08"/><circle cx="487" cy="278" r="13" fill="#d88c57" opacity="0.08"/><circle cx="399" cy="233" r="3" fill="#d88c57" opacity="0.09"/><circle cx="418" cy="251" r="4" fill="#d88c57" opacity="0.12"/><circle cx="49" cy="165" r="11" fill="#d88c57" opacity="0.21"/><circle cx="414" cy="165" r="5" fill="#d88c57" opacity="0.00"/><circle cx="540" cy="139" r="5" fill="#d88c57" opacity="0.07"/><circle cx="195" cy="68" r="3" fill="#d88c57" opacity="0.10"/><circle cx="488" cy="60" r="5" fill="#d88c57" opacity="0.01"/><path d="M161 107h266" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M209 56h164" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M81 314h157" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M10 287h267" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M128 133h234" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M0 275 70 235 130 255 220 205 300 265 390 225 470 255 550 205 640 250V360H0Z" fill="#d88c57" opacity=".10"/><path d="M0 310 130 245 240 295 370 240 510 280 640 250V360H0Z" fill="#d88c57" opacity=".12"/><path d="M0 250q160-45 320 0t320 0" fill="none" stroke="#b7d36e" stroke-width="6" opacity=".65"/><path d="M0 280q160-45 320 0t320 0" fill="none" stroke="#b7d36e" stroke-width="6" opacity=".65"/><path d="M0 310q160-45 320 0t320 0" fill="none" stroke="#b7d36e" stroke-width="6" opacity=".65"/><path d="M130 235v65" stroke="#7f543c" stroke-width="5"/><circle cx="130" cy="235" r="10" fill="#c6d76a"/><path d="M250 235v65" stroke="#7f543c" stroke-width="5"/><circle cx="250" cy="235" r="10" fill="#c6d76a"/><path d="M370 235v65" stroke="#7f543c" stroke-width="5"/><circle cx="370" cy="235" r="10" fill="#c6d76a"/><path d="M490 235v65" stroke="#7f543c" stroke-width="5"/><circle cx="490" cy="235" r="10" fill="#c6d76a"/><path d="M430 250v-60h70v60" fill="#d6b28a" opacity=".65"/>
+<path d="M0 300 640 210v150H0z" fill="#5cd1c1" opacity=".06"/>
+<text x="34" y="42" fill="#c6d66a" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+<text x="34" y="334" fill="#c6d66a" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text></svg>

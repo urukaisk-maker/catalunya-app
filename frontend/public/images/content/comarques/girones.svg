@@ -1,22 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
-  <title id="title">Gironès</title>
-  <desc id="desc">Il·lustració conceptual de Gironès per a l'Explorador de Catalunya.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="hsl(54 42% 11%)"/>
-      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
-    </linearGradient>
-  </defs>
-  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
-  <circle cx="183" cy="119" r="13" fill="hsl(251 78% 72%)" opacity="0.00"/><circle cx="316" cy="321" r="14" fill="hsl(251 78% 72%)" opacity="0.10"/><circle cx="52" cy="150" r="8" fill="hsl(251 78% 72%)" opacity="0.23"/><circle cx="482" cy="78" r="16" fill="hsl(251 78% 72%)" opacity="0.09"/><circle cx="520" cy="157" r="10" fill="hsl(251 78% 72%)" opacity="0.25"/><circle cx="413" cy="100" r="6" fill="hsl(251 78% 72%)" opacity="0.23"/><circle cx="468" cy="305" r="9" fill="hsl(251 78% 72%)" opacity="0.19"/><circle cx="322" cy="293" r="12" fill="hsl(251 78% 72%)" opacity="0.12"/><circle cx="137" cy="300" r="8" fill="hsl(251 78% 72%)" opacity="0.24"/><circle cx="585" cy="40" r="8" fill="hsl(251 78% 72%)" opacity="0.18"/><path d="M20 293h262" stroke="hsl(209 72% 61%)" stroke-width="1" opacity=".18"/><path d="M111 111h103" stroke="hsl(209 72% 61%)" stroke-width="1" opacity=".18"/><path d="M21 103h199" stroke="hsl(209 72% 61%)" stroke-width="1" opacity=".18"/><path d="M22 187h154" stroke="hsl(209 72% 61%)" stroke-width="1" opacity=".18"/><path d="M231 56h202" stroke="hsl(209 72% 61%)" stroke-width="1" opacity=".18"/>
-  <path d="M0 300 640 210v150H0z" fill="hsl(209 72% 61%)" opacity=".08"/>
-  <g>
-          <path d="M185 102 290 74l113 45 44 103-81 78-135-18-73-86z" fill="hsl(209 72% 61%)" opacity=".22" stroke="hsl(209 72% 61%)" stroke-width="5"/>
-          <path d="M226 131 307 112l70 29 25 66-53 48-88-11-46-54z" fill="none" stroke="hsl(251 78% 72%)" stroke-width="4" stroke-dasharray="8 8"/>
-          <circle cx="290" cy="176" r="12" fill="hsl(251 78% 72%)"/>
-          <circle cx="355" cy="214" r="8" fill="hsl(209 72% 61%)"/>
-          <circle cx="240" cy="235" r="8" fill="hsl(209 72% 61%)"/>
-        </g>
-  <text x="34" y="42" fill="hsl(251 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
-  <text x="34" y="334" fill="hsl(209 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text>
-</svg>
+<title id="title">Gironès</title><desc id="desc">Il·lustració vectorial conceptual de Gironès, inspirada en medieval.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2a3554"/><stop offset="1" stop-color="#101a27"/></linearGradient></defs>
+<rect width="640" height="360" rx="24" fill="url(#bg)"/><circle cx="277" cy="153" r="12" fill="#dc9a5c" opacity="0.11"/><circle cx="219" cy="111" r="8" fill="#dc9a5c" opacity="0.14"/><circle cx="453" cy="189" r="14" fill="#dc9a5c" opacity="0.07"/><circle cx="56" cy="98" r="6" fill="#dc9a5c" opacity="0.04"/><circle cx="175" cy="130" r="13" fill="#dc9a5c" opacity="0.02"/><circle cx="147" cy="104" r="9" fill="#dc9a5c" opacity="0.12"/><circle cx="176" cy="236" r="4" fill="#dc9a5c" opacity="0.03"/><circle cx="509" cy="53" r="7" fill="#dc9a5c" opacity="0.08"/><circle cx="82" cy="135" r="11" fill="#dc9a5c" opacity="0.05"/><circle cx="560" cy="118" r="4" fill="#dc9a5c" opacity="0.07"/><path d="M2 229h181" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M19 205h110" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M62 254h228" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M44 250h233" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M29 45h167" stroke="#5cd1c1" stroke-width="1" opacity=".16"/><path d="M0 275 70 235 130 255 220 205 300 265 390 225 470 255 550 205 640 250V360H0Z" fill="#dc9a5c" opacity=".10"/><path d="M0 310 130 245 240 295 370 240 510 280 640 250V360H0Z" fill="#dc9a5c" opacity=".12"/><path d="M95 230h55v48H95z" fill="#e9dec9" opacity=".85"/><path d="M87 230l35.5-24  35.5 24z" fill="#5cd1c1"/><path d="M107 250h8v28h-8zM131 250h8v28h-8z" fill="#344653"/><path d="M180 230h55v48H180z" fill="#e9dec9" opacity=".85"/><path d="M172 230l35.5-24  35.5 24z" fill="#5cd1c1"/><path d="M192 250h8v28h-8zM216 250h8v28h-8z" fill="#344653"/><path d="M390 230h55v48H390z" fill="#e9dec9" opacity=".85"/><path d="M382 230l35.5-24  35.5 24z" fill="#5cd1c1"/><path d="M402 250h8v28h-8zM426 250h8v28h-8z" fill="#344653"/><path d="M475 230h55v48H475z" fill="#e9dec9" opacity=".85"/><path d="M467 230l35.5-24  35.5 24z" fill="#5cd1c1"/><path d="M487 250h8v28h-8zM511 250h8v28h-8z" fill="#344653"/><path d="M275 290v-130h55v130z" fill="#e8deca" opacity=".9"/><path d="M267 160l35.5-38.5 35.5 38.5z" fill="#dc9a5c"/><path d="M294.25 226.3v-23.900000000000002q0-10.25 8.25-10.25q8.25 0 8.25 10.25v23.900000000000002z" fill="#e8bd79" opacity=".75"/><path d="M80 290h480v45H80z" fill="#d9c8a8" opacity=".45"/><path d="M80 290v-24h30v14h30v-14h30v24m240 0v-24h30v14h30v-14h30v24" fill="#d9c8a8" opacity=".65"/>
+<path d="M0 300 640 210v150H0z" fill="#5cd1c1" opacity=".06"/>
+<text x="34" y="42" fill="#e5d3ac" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+<text x="34" y="334" fill="#e5d3ac" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text></svg>
