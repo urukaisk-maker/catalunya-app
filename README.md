@@ -26,6 +26,20 @@
 - 🗄️ **Base de dades** (PostgreSQL 15) — 9 taules relacionals amb 200+ registres reals
 - 🚪 **Proxy invers** (Nginx) — Punt d'entrada únic, capçaleres de seguretat i balanceig
 
+## ✨ Visuals conceptuals
+
+> Il·lustracions d'art generat per a la identitat visual del projecte. **No són captures de pantalla ni mostren una interfície ja implementada.** També s'utilitzen a la portada i a la secció `/sobre` del frontend.
+
+### Catalunya, cap al futur
+Una visió conceptual que combina patrimoni, Mediterrani i tecnologia.
+
+![Concepte futurista de Catalunya](./docs/images/hero-futurista.jpg)
+
+### Explorador de Catalunya
+Una interpretació visual d'un futur centre d'exploració territorial, cultural i gastronòmica.
+
+![Concepte futurista de l'Explorador de Catalunya](./docs/images/explorador-futurista.jpg)
+
 ## 🏗️ Arquitectura
 
 ```
@@ -189,20 +203,6 @@ curl -X POST http://localhost:8000/api/monuments \
     "longitud": 2.1762
   }'
 ```
-
-## ✨ Visuals conceptuals
-
-> Il·lustracions d'art generat per a la identitat visual del projecte. **No són captures de pantalla ni mostren una interfície ja implementada.**
-
-### Catalunya, cap al futur
-Una visió conceptual que combina patrimoni, Mediterrani i tecnologia.
-
-![Concepte futurista de Catalunya](./docs/images/hero-futurista.jpg)
-
-### Explorador de Catalunya
-Una interpretació visual d'un futur centre d'exploració territorial, cultural i gastronòmica.
-
-![Concepte futurista de l'Explorador de Catalunya](./docs/images/explorador-futurista.jpg)
 
 ## 🛠️ Comandes útils
 

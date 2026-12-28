@@ -188,6 +188,69 @@ h1.page-title::after {
   border-radius: 2px;
 }
 
+.home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 340px);
+  gap: 48px;
+  align-items: center;
+  margin: 20px 0 56px;
+}
+
+.home-hero .page-title {
+  text-align: left;
+  margin: 12px 0 24px;
+}
+
+.home-hero .page-title::after {
+  left: 0;
+  transform: none;
+}
+
+.home-hero-copy > p:last-child {
+  max-width: 620px;
+  color: var(--tinta-suau);
+  font-size: 1.08em;
+}
+
+.eyebrow {
+  color: var(--granate);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.78em;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.home-hero img,
+.sobre-visual img {
+  width: 100%;
+  height: auto;
+  border-radius: 24px;
+  object-fit: cover;
+  box-shadow: 0 18px 42px rgba(30, 77, 123, 0.22);
+}
+
+.sobre-visual {
+  display: grid;
+  grid-template-columns: minmax(220px, 340px) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+  margin: 24px 0 48px;
+  padding: 24px;
+  background: var(--carta);
+  border: 1px solid var(--pedra-clar);
+  border-radius: 24px;
+}
+
+.sobre-visual img {
+  max-height: 480px;
+  aspect-ratio: 9 / 16;
+}
+
+.sobre-visual .section-title {
+  margin-top: 0;
+}
+
 .section-title {
   font-family: 'Cinzel', serif;
   font-weight: 600;
@@ -446,6 +509,19 @@ footer.site-footer .diamond {
 /* =====================================================
    RESPONSIVE
    ===================================================== */
+@media (max-width: 800px) {
+  .home-hero,
+  .sobre-visual {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .home-hero img,
+  .sobre-visual img {
+    max-height: 460px;
+  }
+}
+
 @media (max-width: 640px) {
   header.site h1::before,
   header.site h1::after { display: none; }

@@ -1,3 +1,5 @@
+import Image from 'next/image';
+
 async function jget(path) {
   const baseUrl = process.env.BACKEND_URL || 'http://backend:5000';
   const res = await fetch(baseUrl + path, { cache: 'no-store' });
@@ -12,6 +14,23 @@ export default async function SobrePage() {
   return (
     <main className="container">
       <h1 className="page-title">Sobre Catalunya</h1>
+
+      <section className="sobre-visual">
+        <Image
+          src="/images/explorador-futurista.jpg"
+          alt="Concepte d'un explorador hologràfic del patrimoni de Catalunya"
+          width={1536}
+          height={2752}
+          sizes="(max-width: 800px) 100vw, 360px"
+        />
+        <div>
+          <h2 className="section-title">Una mirada al futur</h2>
+          <p>
+            Aquesta il·lustració conceptual imagina un punt d'encontre entre
+            territori, cultura i tecnologia. No és una captura de la interfície.
+          </p>
+        </div>
+      </section>
 
       <h2 className="section-title">Estadistiques</h2>
       <div className="grid">
