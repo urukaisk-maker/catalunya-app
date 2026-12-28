@@ -11,7 +11,7 @@
 [![Node.js](https://img.shields.io/badge/Node.js-18-green?style=flat&logo=node.js)](https://nodejs.org/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-blue?style=flat&logo=postgresql)](https://www.postgresql.org/)
 
-[Arquitectura](#-arquitectura) · [Instal·lació](#-instal·lació-ràpida) · [API](#-api-rest) · [Captures](#-captures) · [Roadmap](#-roadmap)
+[Arquitectura](#-arquitectura) · [Instal·lació](#-instal·lació-ràpida) · [API](#-api-rest) · [Visuals](#-visuals-conceptuals) · [Roadmap](#-roadmap)
 
 </div>
 
@@ -22,7 +22,7 @@
 **Explorador de Catalunya** és una aplicació full-stack dockeritzada que mostra informació turística, cultural i gastronòmica de les quatre províncies catalanes. El projecte demostra una arquitectura de microserveis amb separació estricta de responsabilitats:
 
 - 🎨 **Frontend** (Next.js 14) — Interfície amb rutes dinàmiques, cerca global i mapa interactiu
-- ⚙️ **Backend** (Node.js + Express) — API RESTful amb autenticació Basic Auth per a l'àrea d'administració
+- ⚙️ **Backend** (Node.js + Express) — API RESTful amb autenticació Basic Auth per als endpoints d'administració
 - 🗄️ **Base de dades** (PostgreSQL 15) — 9 taules relacionals amb 200+ registres reals
 - 🚪 **Proxy invers** (Nginx) — Punt d'entrada únic, capçaleres de seguretat i balanceig
 
@@ -108,10 +108,13 @@ cd catalunya-app
 
 # 2. Configurar variables d'entorn
 cp .env.example .env
-# Edita .env si vols canviar ports o credencials
+openssl rand -hex 24   # Utilitza aquest valor per a POSTGRES_PASSWORD
+openssl rand -hex 24   # Utilitza aquest altre valor per a ADMIN_PASSWORD
+# Edita .env i defineix ambdues contrasenyes abans de continuar.
+# El backend no arrancarà si ADMIN_PASSWORD és buida o té un valor per defecte.
 
 # 3. Construir i aixecar tota la infraestructura
-docker-compose up --build -d
+docker compose up --build -d
 
 # 4. Comprovar l'estat
 docker ps
@@ -119,6 +122,8 @@ docker ps
 # 5. Obrir al navegador
 #    http://localhost:8000
 ```
+
+> **Entorn local:** HTTP a `:8000` és només per a desenvolupament. No exposis aquesta configuració a Internet; en producció cal HTTPS i una estratègia de rate limiting per als endpoints d'administració.
 
 ### Verificació
 
@@ -173,7 +178,7 @@ curl "http://localhost:8000/api/cerca?q=dalí"
 
 ```bash
 curl -X POST http://localhost:8000/api/monuments \
-  -u admin:canvia_aixo_2026 \
+  -u admin:LA_TEU_ADMIN_PASSWORD \
   -H "Content-Type: application/json" \
   -d '{
     "nom": "Catedral de Barcelona",
@@ -185,48 +190,19 @@ curl -X POST http://localhost:8000/api/monuments \
   }'
 ```
 
-## 📸 Captures de pantalla
+## ✨ Visuals conceptuals
 
-### 🏠 Pàgina d'inici
-Interfície principal amb el cercador global i les targetes de les quatre províncies, amb paleta de colors inspirada en la Senyera (granate, ocre, cobalt).
+> Il·lustracions d'art generat per a la identitat visual del projecte. **No són captures de pantalla ni mostren una interfície ja implementada.**
 
-![Pàgina d'inici](./docs/screenshots/home.png)
+### Catalunya, cap al futur
+Una visió conceptual que combina patrimoni, Mediterrani i tecnologia.
 
-### 🔍 Cercador global
-Cerca en temps real sobre 9 taules: monuments, comarques, municipis, plats, festes, geografia, cultura i dites.
+![Concepte futurista de Catalunya](./docs/images/hero-futurista.jpg)
 
-![Cercador](./docs/screenshots/cerca.png)
+### Explorador de Catalunya
+Una interpretació visual d'un futur centre d'exploració territorial, cultural i gastronòmica.
 
-### 🗺️ Mapa interactiu
-Mapa Leaflet amb tots els monuments geolocalitzats i popups amb informació detallada.
-
-![Mapa](./docs/screenshots/mapa.png)
-
-### 📚 Sobre Catalunya
-Pàgina amb estadístiques, geografia, símbols culturals i dites catalanes.
-
-![Sobre](./docs/screenshots/sobre.png)
-
-### 🔐 Panell d'administració
-CRUD complet de monuments protegit amb Basic Auth.
-
-![Admin](./docs/screenshots/admin.png)
-
----
-
-## 🎬 Demo en vídeo
-
-> ⬇️ *(Opcional)* Afegeix aquí un GIF animat o vídeo de 30-60 segons mostrant la navegació.
-
-![Demo](./docs/screenshots/demo.gif)
-### Home
-![Home](./docs/screenshots/home.png)
-
-### Mapa interactiu
-![Mapa](./docs/screenshots/mapa.png)
-
-### Panell d'administració
-![Admin](./docs/screenshots/admin.png)
+![Concepte futurista de l'Explorador de Catalunya](./docs/images/explorador-futurista.jpg)
 
 ## 🛠️ Comandes útils
 
@@ -275,6 +251,8 @@ catalunya-app/
 ├── docker-compose.override.yml # Config de desenvolupament
 ├── LICENSE                   # MIT
 ├── README.md                 # Aquest fitxer
+├── docs/
+│   └── images/               # Il·lustracions conceptuals del README
 ├── .github/
 │   └── workflows/
 │       └── ci.yml            # CI automàtic a cada push
@@ -302,8 +280,7 @@ catalunya-app/
 │   │   ├── cultura/          # /cultura
 │   │   ├── cerca/            # /cerca?q=...
 │   │   ├── sobre/            # /sobre
-│   │   ├── mapa/             # /mapa (Leaflet)
-│   │   └── admin/            # /admin (CRUD)
+│   │   └── mapa/             # /mapa (Leaflet)
 │   ├── components/
 │   │   └── SearchBar.jsx
 │   └── lib/
@@ -321,8 +298,8 @@ Consulta **9 taules simultàniament** amb suport per a accents (`unaccent` de Po
 ### 🗺️ Mapa interactiu
 Leaflet + OpenStreetMap amb tots els monuments geolocalitzats. Popups amb nom, tipus i municipi.
 
-### 🔐 Panell d'administració
-CRUD complet de monuments amb Basic Auth. Interfície web a `/admin` per afegir, editar i esborrar sense tocar la BD.
+### 🔐 API d'administració
+Endpoints CRUD de monuments protegits amb Basic Auth. **El panell web d'administració encara està pendent**; actualment cal utilitzar l'API directament.
 
 ### 📱 Responsive
 Funciona a mòbil, tauleta i escriptori. Menú adaptatiu, targetes en grid.
@@ -332,7 +309,8 @@ Funciona a mòbil, tauleta i escriptori. Menú adaptatiu, targetes en grid.
 - [x] **Fase 1** — Infraestructura Docker (4 serveis, xarxa interna, healthchecks)
 - [x] **Fase 2** — Migració a Next.js 14 amb App Router
 - [x] **Fase 3A** — Contingut massiu (200+ registres)
-- [x] **Fase 3B** — CRUD + Basic Auth + pàgina `/admin`
+- [x] **Fase 3B** — API CRUD + Basic Auth
+- [ ] **Fase 3B-panel** — Panell web d'administració
 - [x] **Fase 3C** — Cercador global (9 taules)
 - [x] **Fase 3D** — Frontend final (cercador UI, mapa, /sobre)
 - [ ] **Fase 3E** — Modularització del backend (routes, controllers)
