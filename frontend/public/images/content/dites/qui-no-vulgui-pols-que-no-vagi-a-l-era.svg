@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Qui no vulgui pols, que no vagi a l&#x27;era</title>
+  <desc id="desc">Il·lustració conceptual de Qui no vulgui pols, que no vagi a l&#x27;era per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(30 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="305" cy="305" r="3" fill="hsl(227 78% 72%)" opacity="0.18"/><circle cx="512" cy="109" r="15" fill="hsl(227 78% 72%)" opacity="0.02"/><circle cx="477" cy="63" r="16" fill="hsl(227 78% 72%)" opacity="0.15"/><circle cx="505" cy="88" r="13" fill="hsl(227 78% 72%)" opacity="0.06"/><circle cx="178" cy="79" r="7" fill="hsl(227 78% 72%)" opacity="0.21"/><circle cx="593" cy="223" r="10" fill="hsl(227 78% 72%)" opacity="0.17"/><circle cx="45" cy="182" r="5" fill="hsl(227 78% 72%)" opacity="0.23"/><circle cx="441" cy="144" r="15" fill="hsl(227 78% 72%)" opacity="0.01"/><circle cx="578" cy="99" r="4" fill="hsl(227 78% 72%)" opacity="0.14"/><circle cx="370" cy="286" r="16" fill="hsl(227 78% 72%)" opacity="0.20"/><path d="M52 167h195" stroke="hsl(185 72% 61%)" stroke-width="1" opacity=".18"/><path d="M249 234h274" stroke="hsl(185 72% 61%)" stroke-width="1" opacity=".18"/><path d="M131 316h169" stroke="hsl(185 72% 61%)" stroke-width="1" opacity=".18"/><path d="M22 212h239" stroke="hsl(185 72% 61%)" stroke-width="1" opacity=".18"/><path d="M46 58h102" stroke="hsl(185 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(185 72% 61%)" opacity=".08"/>
+  <g>
+      <path d="M174 115h162c25 0 45 20 45 45v65c0 25-20 45-45 45h-72l-57 37 10-37h-43c-25 0-45-20-45-45v-65c0-25 20-45 45-45z" fill="hsl(185 72% 61%)" opacity=".74"/>
+      <path d="M196 158h110M196 190h145M196 222h88" stroke="hsl(227 78% 72%)" stroke-width="8" stroke-linecap="round" opacity=".9"/>
+    </g>
+  <text x="34" y="42" fill="hsl(227 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(185 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · DITA</text>
+</svg>

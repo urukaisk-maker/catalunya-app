@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Riu Llobregat</title>
+  <desc id="desc">Il·lustració conceptual de Riu Llobregat per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(351 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="208" cy="208" r="9" fill="hsl(188 78% 72%)" opacity="0.04"/><circle cx="229" cy="89" r="3" fill="hsl(188 78% 72%)" opacity="0.13"/><circle cx="400" cy="299" r="11" fill="hsl(188 78% 72%)" opacity="0.22"/><circle cx="135" cy="312" r="7" fill="hsl(188 78% 72%)" opacity="0.13"/><circle cx="129" cy="144" r="5" fill="hsl(188 78% 72%)" opacity="0.15"/><circle cx="122" cy="291" r="14" fill="hsl(188 78% 72%)" opacity="0.23"/><circle cx="219" cy="56" r="15" fill="hsl(188 78% 72%)" opacity="0.23"/><circle cx="373" cy="62" r="11" fill="hsl(188 78% 72%)" opacity="0.18"/><circle cx="186" cy="240" r="9" fill="hsl(188 78% 72%)" opacity="0.12"/><circle cx="144" cy="169" r="7" fill="hsl(188 78% 72%)" opacity="0.17"/><path d="M200 86h98" stroke="hsl(146 72% 61%)" stroke-width="1" opacity=".18"/><path d="M89 182h120" stroke="hsl(146 72% 61%)" stroke-width="1" opacity=".18"/><path d="M63 164h224" stroke="hsl(146 72% 61%)" stroke-width="1" opacity=".18"/><path d="M191 258h139" stroke="hsl(146 72% 61%)" stroke-width="1" opacity=".18"/><path d="M101 55h269" stroke="hsl(146 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(146 72% 61%)" opacity=".08"/>
+  <g>
+          <path d="M145 277 225 143l54 72 39-50 91 112z" fill="hsl(146 72% 61%)" opacity=".72"/>
+          <path d="m225 143 25 34-20 13-20-20z" fill="hsl(188 78% 72%)"/>
+          <path d="M145 277c74-25 132-23 190 0 52 20 104 18 160-3" fill="none" stroke="hsl(188 78% 72%)" stroke-width="8"/>
+          <circle cx="345" cy="108" r="24" fill="hsl(188 78% 72%)" opacity=".8"/>
+        </g>
+  <text x="34" y="42" fill="hsl(188 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(146 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · GEOGRAFIA</text>
+</svg>

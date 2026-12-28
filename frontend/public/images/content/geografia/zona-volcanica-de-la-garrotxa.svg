@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Zona Volcànica de la Garrotxa</title>
+  <desc id="desc">Il·lustració conceptual de Zona Volcànica de la Garrotxa per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(346 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="183" cy="273" r="14" fill="hsl(183 78% 72%)" opacity="0.20"/><circle cx="86" cy="155" r="12" fill="hsl(183 78% 72%)" opacity="0.24"/><circle cx="42" cy="46" r="10" fill="hsl(183 78% 72%)" opacity="0.20"/><circle cx="64" cy="80" r="12" fill="hsl(183 78% 72%)" opacity="0.21"/><circle cx="59" cy="265" r="6" fill="hsl(183 78% 72%)" opacity="0.12"/><circle cx="409" cy="64" r="3" fill="hsl(183 78% 72%)" opacity="0.04"/><circle cx="475" cy="183" r="7" fill="hsl(183 78% 72%)" opacity="0.16"/><circle cx="422" cy="67" r="8" fill="hsl(183 78% 72%)" opacity="0.07"/><circle cx="451" cy="301" r="14" fill="hsl(183 78% 72%)" opacity="0.24"/><circle cx="493" cy="179" r="11" fill="hsl(183 78% 72%)" opacity="0.06"/><path d="M174 90h104" stroke="hsl(141 72% 61%)" stroke-width="1" opacity=".18"/><path d="M11 285h124" stroke="hsl(141 72% 61%)" stroke-width="1" opacity=".18"/><path d="M235 260h289" stroke="hsl(141 72% 61%)" stroke-width="1" opacity=".18"/><path d="M126 88h121" stroke="hsl(141 72% 61%)" stroke-width="1" opacity=".18"/><path d="M232 78h282" stroke="hsl(141 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(141 72% 61%)" opacity=".08"/>
+  <g>
+          <path d="M145 277 225 143l54 72 39-50 91 112z" fill="hsl(141 72% 61%)" opacity=".72"/>
+          <path d="m225 143 25 34-20 13-20-20z" fill="hsl(183 78% 72%)"/>
+          <path d="M145 277c74-25 132-23 190 0 52 20 104 18 160-3" fill="none" stroke="hsl(183 78% 72%)" stroke-width="8"/>
+          <circle cx="345" cy="108" r="24" fill="hsl(183 78% 72%)" opacity=".8"/>
+        </g>
+  <text x="34" y="42" fill="hsl(183 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(141 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · GEOGRAFIA</text>
+</svg>

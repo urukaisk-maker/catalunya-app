@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Baix Empordà</title>
+  <desc id="desc">Il·lustració conceptual de Baix Empordà per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(53 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="186" cy="268" r="5" fill="hsl(250 78% 72%)" opacity="0.22"/><circle cx="550" cy="86" r="4" fill="hsl(250 78% 72%)" opacity="0.08"/><circle cx="348" cy="296" r="4" fill="hsl(250 78% 72%)" opacity="0.00"/><circle cx="363" cy="60" r="5" fill="hsl(250 78% 72%)" opacity="0.06"/><circle cx="481" cy="191" r="9" fill="hsl(250 78% 72%)" opacity="0.24"/><circle cx="373" cy="141" r="6" fill="hsl(250 78% 72%)" opacity="0.00"/><circle cx="583" cy="195" r="16" fill="hsl(250 78% 72%)" opacity="0.23"/><circle cx="477" cy="93" r="3" fill="hsl(250 78% 72%)" opacity="0.10"/><circle cx="258" cy="308" r="5" fill="hsl(250 78% 72%)" opacity="0.25"/><circle cx="40" cy="102" r="10" fill="hsl(250 78% 72%)" opacity="0.18"/><path d="M46 96h148" stroke="hsl(208 72% 61%)" stroke-width="1" opacity=".18"/><path d="M178 147h104" stroke="hsl(208 72% 61%)" stroke-width="1" opacity=".18"/><path d="M109 102h187" stroke="hsl(208 72% 61%)" stroke-width="1" opacity=".18"/><path d="M230 226h154" stroke="hsl(208 72% 61%)" stroke-width="1" opacity=".18"/><path d="M4 50h125" stroke="hsl(208 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(208 72% 61%)" opacity=".08"/>
+  <g>
+          <path d="M185 102 290 74l113 45 44 103-81 78-135-18-73-86z" fill="hsl(208 72% 61%)" opacity=".22" stroke="hsl(208 72% 61%)" stroke-width="5"/>
+          <path d="M226 131 307 112l70 29 25 66-53 48-88-11-46-54z" fill="none" stroke="hsl(250 78% 72%)" stroke-width="4" stroke-dasharray="8 8"/>
+          <circle cx="290" cy="176" r="12" fill="hsl(250 78% 72%)"/>
+          <circle cx="355" cy="214" r="8" fill="hsl(208 72% 61%)"/>
+          <circle cx="240" cy="235" r="8" fill="hsl(208 72% 61%)"/>
+        </g>
+  <text x="34" y="42" fill="hsl(250 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(208 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Crema Catalana</title>
+  <desc id="desc">Il·lustració conceptual de Crema Catalana per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(248 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="255" cy="318" r="10" fill="hsl(85 78% 72%)" opacity="0.06"/><circle cx="448" cy="325" r="7" fill="hsl(85 78% 72%)" opacity="0.00"/><circle cx="391" cy="53" r="4" fill="hsl(85 78% 72%)" opacity="0.22"/><circle cx="518" cy="51" r="9" fill="hsl(85 78% 72%)" opacity="0.14"/><circle cx="127" cy="138" r="16" fill="hsl(85 78% 72%)" opacity="0.16"/><circle cx="456" cy="137" r="11" fill="hsl(85 78% 72%)" opacity="0.19"/><circle cx="266" cy="104" r="6" fill="hsl(85 78% 72%)" opacity="0.25"/><circle cx="116" cy="302" r="3" fill="hsl(85 78% 72%)" opacity="0.19"/><circle cx="580" cy="305" r="16" fill="hsl(85 78% 72%)" opacity="0.09"/><circle cx="242" cy="247" r="10" fill="hsl(85 78% 72%)" opacity="0.18"/><path d="M192 128h103" stroke="hsl(43 72% 61%)" stroke-width="1" opacity=".18"/><path d="M107 227h186" stroke="hsl(43 72% 61%)" stroke-width="1" opacity=".18"/><path d="M247 134h286" stroke="hsl(43 72% 61%)" stroke-width="1" opacity=".18"/><path d="M154 278h226" stroke="hsl(43 72% 61%)" stroke-width="1" opacity=".18"/><path d="M90 202h260" stroke="hsl(43 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(43 72% 61%)" opacity=".08"/>
+  <g>
+          <circle cx="250" cy="184" r="91" fill="none" stroke="hsl(43 72% 61%)" stroke-width="12"/>
+          <circle cx="250" cy="184" r="62" fill="hsl(85 78% 72%)" opacity=".28"/>
+          <path d="M214 179c20-28 55-28 75 0-19 31-55 31-75 0z" fill="hsl(43 72% 61%)" opacity=".8"/>
+          <path d="M225 208c18 14 40 14 58 0" fill="none" stroke="hsl(85 78% 72%)" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="236" cy="162" r="6" fill="hsl(85 78% 72%)"/>
+          <circle cx="267" cy="159" r="6" fill="hsl(85 78% 72%)"/>
+        </g>
+  <text x="34" y="42" fill="hsl(85 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(43 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · GASTRONOMIA</text>
+</svg>

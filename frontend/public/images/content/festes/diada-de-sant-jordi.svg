@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Diada de Sant Jordi</title>
+  <desc id="desc">Il·lustració conceptual de Diada de Sant Jordi per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(172 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="261" cy="323" r="12" fill="hsl(9 78% 72%)" opacity="0.11"/><circle cx="430" cy="155" r="12" fill="hsl(9 78% 72%)" opacity="0.01"/><circle cx="558" cy="192" r="12" fill="hsl(9 78% 72%)" opacity="0.14"/><circle cx="229" cy="75" r="6" fill="hsl(9 78% 72%)" opacity="0.11"/><circle cx="477" cy="65" r="15" fill="hsl(9 78% 72%)" opacity="0.15"/><circle cx="345" cy="57" r="3" fill="hsl(9 78% 72%)" opacity="0.02"/><circle cx="547" cy="151" r="16" fill="hsl(9 78% 72%)" opacity="0.21"/><circle cx="459" cy="159" r="7" fill="hsl(9 78% 72%)" opacity="0.00"/><circle cx="397" cy="298" r="7" fill="hsl(9 78% 72%)" opacity="0.09"/><circle cx="359" cy="306" r="4" fill="hsl(9 78% 72%)" opacity="0.18"/><path d="M110 122h290" stroke="hsl(327 72% 61%)" stroke-width="1" opacity=".18"/><path d="M232 315h298" stroke="hsl(327 72% 61%)" stroke-width="1" opacity=".18"/><path d="M211 47h115" stroke="hsl(327 72% 61%)" stroke-width="1" opacity=".18"/><path d="M1 122h190" stroke="hsl(327 72% 61%)" stroke-width="1" opacity=".18"/><path d="M148 141h174" stroke="hsl(327 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(327 72% 61%)" opacity=".08"/>
+  <g>
+          <path d="M250 91c14 42 55 54 55 105 0 52-38 85-73 85s-73-33-73-85c0-42 29-63 49-95 3 34 19 43 28 54 8-20 11-40 14-64z" fill="hsl(327 72% 61%)" opacity=".82"/>
+          <path d="M250 168c9 24 29 33 29 59 0 28-20 46-40 46s-40-18-40-46c0-23 16-36 27-54 2 18 11 24 16 30 4-11 6-21 8-35z" fill="hsl(9 78% 72%)" opacity=".85"/>
+          <path d="M180 300h140" stroke="hsl(327 72% 61%)" stroke-width="8" stroke-linecap="round"/>
+        </g>
+  <text x="34" y="42" fill="hsl(9 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(327 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · FESTA</text>
+</svg>

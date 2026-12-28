@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Escudella i carn d&#x27;olla</title>
+  <desc id="desc">Il·lustració conceptual de Escudella i carn d&#x27;olla per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(239 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="549" cy="318" r="7" fill="hsl(76 78% 72%)" opacity="0.04"/><circle cx="330" cy="129" r="15" fill="hsl(76 78% 72%)" opacity="0.24"/><circle cx="582" cy="186" r="9" fill="hsl(76 78% 72%)" opacity="0.19"/><circle cx="179" cy="227" r="5" fill="hsl(76 78% 72%)" opacity="0.12"/><circle cx="141" cy="175" r="3" fill="hsl(76 78% 72%)" opacity="0.07"/><circle cx="110" cy="231" r="9" fill="hsl(76 78% 72%)" opacity="0.14"/><circle cx="563" cy="297" r="11" fill="hsl(76 78% 72%)" opacity="0.16"/><circle cx="173" cy="42" r="8" fill="hsl(76 78% 72%)" opacity="0.18"/><circle cx="279" cy="241" r="15" fill="hsl(76 78% 72%)" opacity="0.01"/><circle cx="580" cy="115" r="6" fill="hsl(76 78% 72%)" opacity="0.18"/><path d="M212 162h285" stroke="hsl(34 72% 61%)" stroke-width="1" opacity=".18"/><path d="M215 309h239" stroke="hsl(34 72% 61%)" stroke-width="1" opacity=".18"/><path d="M108 315h280" stroke="hsl(34 72% 61%)" stroke-width="1" opacity=".18"/><path d="M82 302h111" stroke="hsl(34 72% 61%)" stroke-width="1" opacity=".18"/><path d="M197 183h290" stroke="hsl(34 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(34 72% 61%)" opacity=".08"/>
+  <g>
+          <circle cx="250" cy="184" r="91" fill="none" stroke="hsl(34 72% 61%)" stroke-width="12"/>
+          <circle cx="250" cy="184" r="62" fill="hsl(76 78% 72%)" opacity=".28"/>
+          <path d="M214 179c20-28 55-28 75 0-19 31-55 31-75 0z" fill="hsl(34 72% 61%)" opacity=".8"/>
+          <path d="M225 208c18 14 40 14 58 0" fill="none" stroke="hsl(76 78% 72%)" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="236" cy="162" r="6" fill="hsl(76 78% 72%)"/>
+          <circle cx="267" cy="159" r="6" fill="hsl(76 78% 72%)"/>
+        </g>
+  <text x="34" y="42" fill="hsl(76 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(34 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · GASTRONOMIA</text>
+</svg>

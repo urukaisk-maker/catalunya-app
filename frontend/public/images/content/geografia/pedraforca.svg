@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Pedraforca</title>
+  <desc id="desc">Il·lustració conceptual de Pedraforca per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(352 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="522" cy="237" r="14" fill="hsl(189 78% 72%)" opacity="0.02"/><circle cx="293" cy="194" r="4" fill="hsl(189 78% 72%)" opacity="0.23"/><circle cx="318" cy="178" r="11" fill="hsl(189 78% 72%)" opacity="0.19"/><circle cx="448" cy="200" r="9" fill="hsl(189 78% 72%)" opacity="0.09"/><circle cx="76" cy="109" r="13" fill="hsl(189 78% 72%)" opacity="0.24"/><circle cx="62" cy="207" r="4" fill="hsl(189 78% 72%)" opacity="0.22"/><circle cx="547" cy="203" r="16" fill="hsl(189 78% 72%)" opacity="0.16"/><circle cx="562" cy="174" r="5" fill="hsl(189 78% 72%)" opacity="0.15"/><circle cx="352" cy="284" r="14" fill="hsl(189 78% 72%)" opacity="0.07"/><circle cx="317" cy="154" r="14" fill="hsl(189 78% 72%)" opacity="0.15"/><path d="M190 204h134" stroke="hsl(147 72% 61%)" stroke-width="1" opacity=".18"/><path d="M73 239h213" stroke="hsl(147 72% 61%)" stroke-width="1" opacity=".18"/><path d="M228 198h132" stroke="hsl(147 72% 61%)" stroke-width="1" opacity=".18"/><path d="M231 242h196" stroke="hsl(147 72% 61%)" stroke-width="1" opacity=".18"/><path d="M149 194h272" stroke="hsl(147 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(147 72% 61%)" opacity=".08"/>
+  <g>
+          <path d="M145 277 225 143l54 72 39-50 91 112z" fill="hsl(147 72% 61%)" opacity=".72"/>
+          <path d="m225 143 25 34-20 13-20-20z" fill="hsl(189 78% 72%)"/>
+          <path d="M145 277c74-25 132-23 190 0 52 20 104 18 160-3" fill="none" stroke="hsl(189 78% 72%)" stroke-width="8"/>
+          <circle cx="345" cy="108" r="24" fill="hsl(189 78% 72%)" opacity=".8"/>
+        </g>
+  <text x="34" y="42" fill="hsl(189 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(147 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · GEOGRAFIA</text>
+</svg>

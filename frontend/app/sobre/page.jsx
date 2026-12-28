@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import ContentImage from '@/components/ContentImage';
 
 async function jget(path) {
   const baseUrl = process.env.BACKEND_URL || 'http://backend:5000';
@@ -47,6 +48,7 @@ export default async function SobrePage() {
       <div className="grid">
         {geo.map(g => (
           <div key={g.id} className="card small">
+            <ContentImage category="geografia" name={g.nom} />
             <h3>{g.nom}</h3>
             <p style={{ fontSize: '.85em', color: '#c60b1e' }}>{g.tipus}{g.altitud ? ' · ' + g.altitud + ' m' : ''}</p>
             <p>{g.descripcio}</p>
@@ -58,6 +60,7 @@ export default async function SobrePage() {
       <div className="grid">
         {cultura.map(c => (
           <div key={c.id} className="card small">
+            <ContentImage category="cultura" name={c.nom} />
             <h3>{c.nom}</h3>
             <p style={{ fontSize: '.85em', color: '#c60b1e' }}>{c.categoria}</p>
             <p>{c.descripcio}</p>
@@ -69,6 +72,7 @@ export default async function SobrePage() {
       <div className="grid">
         {dites.map(d => (
           <div key={d.id} className="card small">
+            <ContentImage category="dites" name={d.text} />
             <h3 style={{ fontStyle: 'italic' }}>"{d.text}"</h3>
             <p style={{ fontSize: '.9em' }}>{d.significat}</p>
           </div>

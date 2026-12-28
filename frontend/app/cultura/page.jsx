@@ -1,3 +1,4 @@
+import ContentImage from '@/components/ContentImage';
 import { getFestes } from '@/lib/api';
 
 export default async function CulturaPage() {
@@ -9,6 +10,7 @@ export default async function CulturaPage() {
       <div className="grid">
         {festes.map((f) => (
           <div key={f.id} className="card small">
+            <ContentImage category="festes" name={f.nom} />
             <h3>
               {f.nom} {f.patrimoni_unesco && '🏛️'}
             </h3>

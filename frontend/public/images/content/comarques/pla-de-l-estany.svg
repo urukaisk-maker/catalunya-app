@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Pla de l&#x27;Estany</title>
+  <desc id="desc">Il·lustració conceptual de Pla de l&#x27;Estany per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(47 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="523" cy="141" r="4" fill="hsl(244 78% 72%)" opacity="0.00"/><circle cx="415" cy="99" r="12" fill="hsl(244 78% 72%)" opacity="0.16"/><circle cx="309" cy="126" r="16" fill="hsl(244 78% 72%)" opacity="0.13"/><circle cx="326" cy="318" r="16" fill="hsl(244 78% 72%)" opacity="0.04"/><circle cx="415" cy="272" r="4" fill="hsl(244 78% 72%)" opacity="0.07"/><circle cx="154" cy="206" r="6" fill="hsl(244 78% 72%)" opacity="0.07"/><circle cx="546" cy="168" r="10" fill="hsl(244 78% 72%)" opacity="0.06"/><circle cx="52" cy="221" r="15" fill="hsl(244 78% 72%)" opacity="0.18"/><circle cx="64" cy="250" r="9" fill="hsl(244 78% 72%)" opacity="0.07"/><circle cx="220" cy="128" r="9" fill="hsl(244 78% 72%)" opacity="0.18"/><path d="M151 309h271" stroke="hsl(202 72% 61%)" stroke-width="1" opacity=".18"/><path d="M167 146h247" stroke="hsl(202 72% 61%)" stroke-width="1" opacity=".18"/><path d="M47 163h223" stroke="hsl(202 72% 61%)" stroke-width="1" opacity=".18"/><path d="M194 171h288" stroke="hsl(202 72% 61%)" stroke-width="1" opacity=".18"/><path d="M230 66h294" stroke="hsl(202 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(202 72% 61%)" opacity=".08"/>
+  <g>
+          <path d="M185 102 290 74l113 45 44 103-81 78-135-18-73-86z" fill="hsl(202 72% 61%)" opacity=".22" stroke="hsl(202 72% 61%)" stroke-width="5"/>
+          <path d="M226 131 307 112l70 29 25 66-53 48-88-11-46-54z" fill="none" stroke="hsl(244 78% 72%)" stroke-width="4" stroke-dasharray="8 8"/>
+          <circle cx="290" cy="176" r="12" fill="hsl(244 78% 72%)"/>
+          <circle cx="355" cy="214" r="8" fill="hsl(202 72% 61%)"/>
+          <circle cx="240" cy="235" r="8" fill="hsl(202 72% 61%)"/>
+        </g>
+  <text x="34" y="42" fill="hsl(244 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(202 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Noguera</title>
+  <desc id="desc">Il·lustració conceptual de Noguera per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(60 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="590" cy="149" r="6" fill="hsl(257 78% 72%)" opacity="0.21"/><circle cx="536" cy="46" r="12" fill="hsl(257 78% 72%)" opacity="0.06"/><circle cx="180" cy="253" r="9" fill="hsl(257 78% 72%)" opacity="0.15"/><circle cx="202" cy="168" r="16" fill="hsl(257 78% 72%)" opacity="0.09"/><circle cx="290" cy="241" r="15" fill="hsl(257 78% 72%)" opacity="0.02"/><circle cx="75" cy="190" r="4" fill="hsl(257 78% 72%)" opacity="0.02"/><circle cx="216" cy="95" r="10" fill="hsl(257 78% 72%)" opacity="0.12"/><circle cx="594" cy="220" r="9" fill="hsl(257 78% 72%)" opacity="0.03"/><circle cx="593" cy="63" r="14" fill="hsl(257 78% 72%)" opacity="0.15"/><circle cx="363" cy="275" r="5" fill="hsl(257 78% 72%)" opacity="0.23"/><path d="M137 297h211" stroke="hsl(215 72% 61%)" stroke-width="1" opacity=".18"/><path d="M162 287h126" stroke="hsl(215 72% 61%)" stroke-width="1" opacity=".18"/><path d="M139 173h121" stroke="hsl(215 72% 61%)" stroke-width="1" opacity=".18"/><path d="M130 195h129" stroke="hsl(215 72% 61%)" stroke-width="1" opacity=".18"/><path d="M129 297h110" stroke="hsl(215 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(215 72% 61%)" opacity=".08"/>
+  <g>
+          <path d="M185 102 290 74l113 45 44 103-81 78-135-18-73-86z" fill="hsl(215 72% 61%)" opacity=".22" stroke="hsl(215 72% 61%)" stroke-width="5"/>
+          <path d="M226 131 307 112l70 29 25 66-53 48-88-11-46-54z" fill="none" stroke="hsl(257 78% 72%)" stroke-width="4" stroke-dasharray="8 8"/>
+          <circle cx="290" cy="176" r="12" fill="hsl(257 78% 72%)"/>
+          <circle cx="355" cy="214" r="8" fill="hsl(215 72% 61%)"/>
+          <circle cx="240" cy="235" r="8" fill="hsl(215 72% 61%)"/>
+        </g>
+  <text x="34" y="42" fill="hsl(257 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(215 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · COMARCA</text>
+</svg>

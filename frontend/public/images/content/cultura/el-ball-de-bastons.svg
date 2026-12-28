@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">El Ball de Bastons</title>
+  <desc id="desc">Il·lustració conceptual de El Ball de Bastons per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(121 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="110" cy="100" r="3" fill="hsl(318 78% 72%)" opacity="0.10"/><circle cx="57" cy="142" r="6" fill="hsl(318 78% 72%)" opacity="0.10"/><circle cx="275" cy="261" r="15" fill="hsl(318 78% 72%)" opacity="0.16"/><circle cx="136" cy="159" r="5" fill="hsl(318 78% 72%)" opacity="0.16"/><circle cx="549" cy="256" r="16" fill="hsl(318 78% 72%)" opacity="0.19"/><circle cx="239" cy="136" r="11" fill="hsl(318 78% 72%)" opacity="0.01"/><circle cx="274" cy="192" r="6" fill="hsl(318 78% 72%)" opacity="0.22"/><circle cx="154" cy="126" r="5" fill="hsl(318 78% 72%)" opacity="0.19"/><circle cx="417" cy="185" r="14" fill="hsl(318 78% 72%)" opacity="0.14"/><circle cx="444" cy="149" r="7" fill="hsl(318 78% 72%)" opacity="0.21"/><path d="M23 136h181" stroke="hsl(276 72% 61%)" stroke-width="1" opacity=".18"/><path d="M43 59h235" stroke="hsl(276 72% 61%)" stroke-width="1" opacity=".18"/><path d="M1 117h210" stroke="hsl(276 72% 61%)" stroke-width="1" opacity=".18"/><path d="M63 132h134" stroke="hsl(276 72% 61%)" stroke-width="1" opacity=".18"/><path d="M23 280h229" stroke="hsl(276 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(276 72% 61%)" opacity=".08"/>
+  <g>
+          <path d="m250 91 82 93-82 105-82-105z" fill="hsl(276 72% 61%)" opacity=".72"/>
+          <path d="m250 125 48 59-48 76-48-76z" fill="none" stroke="hsl(318 78% 72%)" stroke-width="6"/>
+          <path d="M173 300h154" stroke="hsl(276 72% 61%)" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="250" cy="184" r="11" fill="hsl(318 78% 72%)"/>
+        </g>
+  <text x="34" y="42" fill="hsl(318 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(276 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · CULTURA</text>
+</svg>

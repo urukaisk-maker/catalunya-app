@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Castell de Peralada</title>
+  <desc id="desc">Il·lustració conceptual de Castell de Peralada per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(227 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="543" cy="197" r="3" fill="hsl(64 78% 72%)" opacity="0.14"/><circle cx="109" cy="285" r="6" fill="hsl(64 78% 72%)" opacity="0.06"/><circle cx="138" cy="189" r="12" fill="hsl(64 78% 72%)" opacity="0.14"/><circle cx="74" cy="186" r="16" fill="hsl(64 78% 72%)" opacity="0.24"/><circle cx="217" cy="303" r="12" fill="hsl(64 78% 72%)" opacity="0.25"/><circle cx="484" cy="60" r="9" fill="hsl(64 78% 72%)" opacity="0.15"/><circle cx="373" cy="68" r="3" fill="hsl(64 78% 72%)" opacity="0.02"/><circle cx="298" cy="98" r="12" fill="hsl(64 78% 72%)" opacity="0.24"/><circle cx="315" cy="264" r="16" fill="hsl(64 78% 72%)" opacity="0.19"/><circle cx="411" cy="174" r="11" fill="hsl(64 78% 72%)" opacity="0.11"/><path d="M75 280h216" stroke="hsl(22 72% 61%)" stroke-width="1" opacity=".18"/><path d="M93 166h294" stroke="hsl(22 72% 61%)" stroke-width="1" opacity=".18"/><path d="M20 75h171" stroke="hsl(22 72% 61%)" stroke-width="1" opacity=".18"/><path d="M64 57h199" stroke="hsl(22 72% 61%)" stroke-width="1" opacity=".18"/><path d="M178 48h265" stroke="hsl(22 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(22 72% 61%)" opacity=".08"/>
+  <g>
+          <path d="M205 286V174c0-74 90-74 90 0v112" fill="none" stroke="hsl(22 72% 61%)" stroke-width="12"/>
+          <path d="M232 286V181c0-43 36-43 36 0v105" fill="none" stroke="hsl(64 78% 72%)" stroke-width="6"/>
+          <rect x="176" y="278" width="148" height="16" rx="8" fill="hsl(22 72% 61%)"/>
+          <rect x="185" y="150" width="18" height="128" fill="hsl(22 72% 61%)" opacity=".75"/>
+          <rect x="297" y="150" width="18" height="128" fill="hsl(22 72% 61%)" opacity=".75"/>
+          <path d="M165 318h170" stroke="hsl(64 78% 72%)" stroke-width="5" opacity=".65"/>
+        </g>
+  <text x="34" y="42" fill="hsl(64 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(22 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · MONUMENT</text>
+</svg>

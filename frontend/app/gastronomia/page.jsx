@@ -1,3 +1,4 @@
+import ContentImage from '@/components/ContentImage';
 import { getPlats } from '@/lib/api';
 
 export default async function GastronomiaPage() {
@@ -9,6 +10,7 @@ export default async function GastronomiaPage() {
       <div className="grid">
         {plats.map((p) => (
           <div key={p.id} className="card small">
+            <ContentImage category="plats" name={p.nom} />
             <h3>{p.nom}</h3>
             <p style={{ fontSize: '.9em', color: '#c60b1e', marginBottom: 8 }}>
               📍 {p.origen} · 🍽️ {p.temporada}

@@ -339,6 +339,16 @@ h1.page-title::after {
 
 .card.small { padding: 20px; }
 
+.content-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 16px;
+  background: #101820;
+}
+
 /* =====================================================
    BADGES
    ===================================================== */

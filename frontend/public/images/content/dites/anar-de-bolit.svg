@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Anar de bòlit</title>
+  <desc id="desc">Il·lustració conceptual de Anar de bòlit per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(32 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="335" cy="116" r="6" fill="hsl(229 78% 72%)" opacity="0.17"/><circle cx="226" cy="101" r="3" fill="hsl(229 78% 72%)" opacity="0.09"/><circle cx="450" cy="89" r="12" fill="hsl(229 78% 72%)" opacity="0.18"/><circle cx="359" cy="220" r="16" fill="hsl(229 78% 72%)" opacity="0.09"/><circle cx="79" cy="321" r="10" fill="hsl(229 78% 72%)" opacity="0.07"/><circle cx="121" cy="121" r="16" fill="hsl(229 78% 72%)" opacity="0.16"/><circle cx="586" cy="309" r="5" fill="hsl(229 78% 72%)" opacity="0.06"/><circle cx="572" cy="145" r="4" fill="hsl(229 78% 72%)" opacity="0.06"/><circle cx="584" cy="185" r="14" fill="hsl(229 78% 72%)" opacity="0.09"/><circle cx="72" cy="95" r="13" fill="hsl(229 78% 72%)" opacity="0.18"/><path d="M46 279h159" stroke="hsl(187 72% 61%)" stroke-width="1" opacity=".18"/><path d="M167 97h192" stroke="hsl(187 72% 61%)" stroke-width="1" opacity=".18"/><path d="M138 147h181" stroke="hsl(187 72% 61%)" stroke-width="1" opacity=".18"/><path d="M41 77h194" stroke="hsl(187 72% 61%)" stroke-width="1" opacity=".18"/><path d="M157 48h103" stroke="hsl(187 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(187 72% 61%)" opacity=".08"/>
+  <g>
+      <path d="M174 115h162c25 0 45 20 45 45v65c0 25-20 45-45 45h-72l-57 37 10-37h-43c-25 0-45-20-45-45v-65c0-25 20-45 45-45z" fill="hsl(187 72% 61%)" opacity=".74"/>
+      <path d="M196 158h110M196 190h145M196 222h88" stroke="hsl(229 78% 72%)" stroke-width="8" stroke-linecap="round" opacity=".9"/>
+    </g>
+  <text x="34" y="42" fill="hsl(229 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(187 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · DITA</text>
+</svg>
