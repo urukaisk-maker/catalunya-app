@@ -5,6 +5,10 @@ import './globals.css';
 export const metadata = {
   title: 'Explorador de Catalunya',
   description: 'Províncies, comarques, municipis i monuments de Catalunya',
+  icons: {
+    icon: '/favicon.svg',
+    shortcut: '/favicon.svg',
+  },
 };
 
 export default function RootLayout({ children }) {

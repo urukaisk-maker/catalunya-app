@@ -35,8 +35,22 @@ export default function MapaPage() {
       attribution: '© OpenStreetMap', maxZoom: 18
     }).addTo(map);
     monuments.forEach(m => {
-      L.marker([m.latitud, m.longitud]).addTo(map)
-        .bindPopup('<strong>' + m.nom + '</strong><br/>' + (m.tipus || '') + '<br/>' + m.municipi);
+      const popup = document.createElement('div');
+      const title = document.createElement('strong');
+      title.textContent = m.nom ?? '';
+      popup.appendChild(title);
+
+      if (m.tipus) {
+        popup.appendChild(document.createElement('br'));
+        popup.appendChild(document.createTextNode(m.tipus));
+      }
+
+      if (m.municipi) {
+        popup.appendChild(document.createElement('br'));
+        popup.appendChild(document.createTextNode(m.municipi));
+      }
+
+      L.marker([m.latitud, m.longitud]).addTo(map).bindPopup(popup);
     });
     mapInstance.current = map;
   }, [carregat, monuments]);

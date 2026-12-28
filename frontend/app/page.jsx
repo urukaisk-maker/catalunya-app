@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { getProvincies } from '@/lib/api';
 import Badge from '@/components/Badge';
@@ -7,7 +8,24 @@ export default async function Home() {
 
   return (
     <main className="container">
-      <h1 className="page-title">Les Quatre Províncies</h1>
+      <section className="home-hero">
+        <div className="home-hero-copy">
+          <p className="eyebrow">Territori · Cultura · Futur</p>
+          <h1 className="page-title">Les Quatre Províncies</h1>
+          <p>
+            Explora el patrimoni, els paisatges i les tradicions de Catalunya
+            a través d'una experiència visual inspirada en el futur.
+          </p>
+        </div>
+        <Image
+          src="/images/hero-futurista.jpg"
+          alt="Il·lustració conceptual futurista de Catalunya"
+          width={768}
+          height={1376}
+          priority
+          sizes="(max-width: 800px) 100vw, 340px"
+        />
+      </section>
 
       <div className="grid">
         {provincies.map((p) => (
