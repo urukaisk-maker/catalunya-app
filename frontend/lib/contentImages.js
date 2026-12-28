@@ -7,6 +7,14 @@ export function slugify(value) {
     .replace(/^-+|-+$/g, '');
 }
 
+const photographicMonuments = new Set([
+  'amfiteatre-de-tarraco',
+  'aqueducte-de-les-ferreres',
+  'sagrada-familia',
+]);
+
 export function contentImage(category, name) {
-  return `/images/content/${category}/${slugify(name)}.svg`;
+  const slug = slugify(name);
+  const extension = category === 'monuments' && photographicMonuments.has(slug) ? 'jpg' : 'svg';
+  return `/images/content/${category}/${slug}.${extension}`;
 }
