@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import ContentImage from '@/components/ContentImage';
 import { notFound } from 'next/navigation';
 import { getProvincia, getComarques, getMonumentsProv } from '@/lib/api';
 
@@ -27,6 +28,7 @@ export default async function ProvinciaPage({ params }) {
           <div className="grid">
             {comarques.map((c) => (
               <div key={c.id} className="card small">
+                <ContentImage category="comarques" name={c.nom} />
                 <h3>{c.nom}</h3>
                 <p><strong>Capital:</strong> {c.capital}</p>
               </div>
@@ -41,6 +43,7 @@ export default async function ProvinciaPage({ params }) {
           <div className="grid">
             {monuments.map((m) => (
               <div key={m.id} className="card small">
+                <ContentImage category="monuments" name={m.nom} />
                 <h3>{m.nom}</h3>
                 <p><strong>Tipus:</strong> {m.tipus}</p>
                 <p><strong>Municipi:</strong> {m.municipi}</p>

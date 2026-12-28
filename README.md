@@ -40,6 +40,15 @@ Una interpretació visual d'un futur centre d'exploració territorial, cultural 
 
 ![Concepte futurista de l'Explorador de Catalunya](./docs/images/explorador-futurista.jpg)
 
+### Imatges de les fitxes
+Les fitxes de monuments, comarques, plats, festes, geografia, cultura i dices inclouen il·lustracions SVG conceptuals. Es troben a `frontend/public/images/content/` i es poden regenerar amb:
+
+```bash
+python3 scripts/generate_content_images.py
+```
+
+Són representacions abstractes, no fotografies dels edificis o llocs reals.
+
 ## 🏗️ Arquitectura
 
 ```

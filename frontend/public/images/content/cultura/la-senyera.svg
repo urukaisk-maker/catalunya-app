@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">La Senyera</title>
+  <desc id="desc">Il·lustració conceptual de La Senyera per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(118 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="507" cy="274" r="5" fill="hsl(315 78% 72%)" opacity="0.03"/><circle cx="354" cy="208" r="16" fill="hsl(315 78% 72%)" opacity="0.14"/><circle cx="426" cy="221" r="14" fill="hsl(315 78% 72%)" opacity="0.01"/><circle cx="424" cy="104" r="10" fill="hsl(315 78% 72%)" opacity="0.09"/><circle cx="321" cy="233" r="6" fill="hsl(315 78% 72%)" opacity="0.08"/><circle cx="302" cy="274" r="9" fill="hsl(315 78% 72%)" opacity="0.06"/><circle cx="410" cy="269" r="7" fill="hsl(315 78% 72%)" opacity="0.15"/><circle cx="124" cy="307" r="15" fill="hsl(315 78% 72%)" opacity="0.01"/><circle cx="133" cy="118" r="6" fill="hsl(315 78% 72%)" opacity="0.17"/><circle cx="599" cy="225" r="16" fill="hsl(315 78% 72%)" opacity="0.07"/><path d="M178 163h213" stroke="hsl(273 72% 61%)" stroke-width="1" opacity=".18"/><path d="M136 283h147" stroke="hsl(273 72% 61%)" stroke-width="1" opacity=".18"/><path d="M229 80h148" stroke="hsl(273 72% 61%)" stroke-width="1" opacity=".18"/><path d="M149 242h101" stroke="hsl(273 72% 61%)" stroke-width="1" opacity=".18"/><path d="M193 307h261" stroke="hsl(273 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(273 72% 61%)" opacity=".08"/>
+  <g>
+          <path d="m250 91 82 93-82 105-82-105z" fill="hsl(273 72% 61%)" opacity=".72"/>
+          <path d="m250 125 48 59-48 76-48-76z" fill="none" stroke="hsl(315 78% 72%)" stroke-width="6"/>
+          <path d="M173 300h154" stroke="hsl(273 72% 61%)" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="250" cy="184" r="11" fill="hsl(315 78% 72%)"/>
+        </g>
+  <text x="34" y="42" fill="hsl(315 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(273 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · CULTURA</text>
+</svg>

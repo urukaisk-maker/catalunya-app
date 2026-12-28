@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">La Sardana</title>
+  <desc id="desc">Il·lustració conceptual de La Sardana per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(99 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="386" cy="119" r="10" fill="hsl(296 78% 72%)" opacity="0.07"/><circle cx="426" cy="96" r="12" fill="hsl(296 78% 72%)" opacity="0.07"/><circle cx="476" cy="68" r="8" fill="hsl(296 78% 72%)" opacity="0.04"/><circle cx="440" cy="69" r="16" fill="hsl(296 78% 72%)" opacity="0.16"/><circle cx="531" cy="323" r="15" fill="hsl(296 78% 72%)" opacity="0.12"/><circle cx="153" cy="180" r="14" fill="hsl(296 78% 72%)" opacity="0.20"/><circle cx="502" cy="242" r="7" fill="hsl(296 78% 72%)" opacity="0.11"/><circle cx="428" cy="242" r="13" fill="hsl(296 78% 72%)" opacity="0.16"/><circle cx="209" cy="202" r="14" fill="hsl(296 78% 72%)" opacity="0.09"/><circle cx="519" cy="135" r="8" fill="hsl(296 78% 72%)" opacity="0.22"/><path d="M240 120h182" stroke="hsl(254 72% 61%)" stroke-width="1" opacity=".18"/><path d="M212 167h212" stroke="hsl(254 72% 61%)" stroke-width="1" opacity=".18"/><path d="M111 266h285" stroke="hsl(254 72% 61%)" stroke-width="1" opacity=".18"/><path d="M188 208h278" stroke="hsl(254 72% 61%)" stroke-width="1" opacity=".18"/><path d="M21 193h262" stroke="hsl(254 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(254 72% 61%)" opacity=".08"/>
+  <g>
+          <path d="m250 91 82 93-82 105-82-105z" fill="hsl(254 72% 61%)" opacity=".72"/>
+          <path d="m250 125 48 59-48 76-48-76z" fill="none" stroke="hsl(296 78% 72%)" stroke-width="6"/>
+          <path d="M173 300h154" stroke="hsl(254 72% 61%)" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="250" cy="184" r="11" fill="hsl(296 78% 72%)"/>
+        </g>
+  <text x="34" y="42" fill="hsl(296 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(254 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · CULTURA</text>
+</svg>

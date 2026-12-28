@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Cap de Creus</title>
+  <desc id="desc">Il·lustració conceptual de Cap de Creus per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(345 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="467" cy="237" r="7" fill="hsl(182 78% 72%)" opacity="0.14"/><circle cx="235" cy="71" r="12" fill="hsl(182 78% 72%)" opacity="0.02"/><circle cx="136" cy="86" r="9" fill="hsl(182 78% 72%)" opacity="0.21"/><circle cx="326" cy="85" r="11" fill="hsl(182 78% 72%)" opacity="0.21"/><circle cx="483" cy="138" r="8" fill="hsl(182 78% 72%)" opacity="0.05"/><circle cx="131" cy="291" r="15" fill="hsl(182 78% 72%)" opacity="0.09"/><circle cx="430" cy="147" r="9" fill="hsl(182 78% 72%)" opacity="0.19"/><circle cx="301" cy="225" r="6" fill="hsl(182 78% 72%)" opacity="0.01"/><circle cx="303" cy="246" r="13" fill="hsl(182 78% 72%)" opacity="0.02"/><circle cx="409" cy="134" r="11" fill="hsl(182 78% 72%)" opacity="0.25"/><path d="M198 260h150" stroke="hsl(140 72% 61%)" stroke-width="1" opacity=".18"/><path d="M31 95h149" stroke="hsl(140 72% 61%)" stroke-width="1" opacity=".18"/><path d="M194 123h222" stroke="hsl(140 72% 61%)" stroke-width="1" opacity=".18"/><path d="M187 150h171" stroke="hsl(140 72% 61%)" stroke-width="1" opacity=".18"/><path d="M24 45h119" stroke="hsl(140 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(140 72% 61%)" opacity=".08"/>
+  <g>
+          <path d="M145 277 225 143l54 72 39-50 91 112z" fill="hsl(140 72% 61%)" opacity=".72"/>
+          <path d="m225 143 25 34-20 13-20-20z" fill="hsl(182 78% 72%)"/>
+          <path d="M145 277c74-25 132-23 190 0 52 20 104 18 160-3" fill="none" stroke="hsl(182 78% 72%)" stroke-width="8"/>
+          <circle cx="345" cy="108" r="24" fill="hsl(182 78% 72%)" opacity=".8"/>
+        </g>
+  <text x="34" y="42" fill="hsl(182 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(140 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · GEOGRAFIA</text>
+</svg>

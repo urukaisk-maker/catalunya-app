@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">El Cant de la Sibil·la</title>
+  <desc id="desc">Il·lustració conceptual de El Cant de la Sibil·la per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(126 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="596" cy="308" r="5" fill="hsl(323 78% 72%)" opacity="0.04"/><circle cx="264" cy="114" r="14" fill="hsl(323 78% 72%)" opacity="0.01"/><circle cx="329" cy="192" r="8" fill="hsl(323 78% 72%)" opacity="0.09"/><circle cx="309" cy="294" r="11" fill="hsl(323 78% 72%)" opacity="0.10"/><circle cx="177" cy="174" r="10" fill="hsl(323 78% 72%)" opacity="0.09"/><circle cx="98" cy="249" r="5" fill="hsl(323 78% 72%)" opacity="0.05"/><circle cx="318" cy="104" r="12" fill="hsl(323 78% 72%)" opacity="0.15"/><circle cx="407" cy="206" r="8" fill="hsl(323 78% 72%)" opacity="0.13"/><circle cx="279" cy="161" r="10" fill="hsl(323 78% 72%)" opacity="0.08"/><circle cx="232" cy="61" r="14" fill="hsl(323 78% 72%)" opacity="0.18"/><path d="M114 129h196" stroke="hsl(281 72% 61%)" stroke-width="1" opacity=".18"/><path d="M43 266h125" stroke="hsl(281 72% 61%)" stroke-width="1" opacity=".18"/><path d="M55 130h268" stroke="hsl(281 72% 61%)" stroke-width="1" opacity=".18"/><path d="M199 163h158" stroke="hsl(281 72% 61%)" stroke-width="1" opacity=".18"/><path d="M192 225h127" stroke="hsl(281 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(281 72% 61%)" opacity=".08"/>
+  <g>
+          <path d="m250 91 82 93-82 105-82-105z" fill="hsl(281 72% 61%)" opacity=".72"/>
+          <path d="m250 125 48 59-48 76-48-76z" fill="none" stroke="hsl(323 78% 72%)" stroke-width="6"/>
+          <path d="M173 300h154" stroke="hsl(281 72% 61%)" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="250" cy="184" r="11" fill="hsl(323 78% 72%)"/>
+        </g>
+  <text x="34" y="42" fill="hsl(323 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(281 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · CULTURA</text>
+</svg>

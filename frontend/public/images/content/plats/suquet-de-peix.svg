@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Suquet de peix</title>
+  <desc id="desc">Il·lustració conceptual de Suquet de peix per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(255 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="312" cy="323" r="13" fill="hsl(92 78% 72%)" opacity="0.02"/><circle cx="440" cy="215" r="13" fill="hsl(92 78% 72%)" opacity="0.08"/><circle cx="240" cy="237" r="12" fill="hsl(92 78% 72%)" opacity="0.18"/><circle cx="86" cy="54" r="10" fill="hsl(92 78% 72%)" opacity="0.24"/><circle cx="172" cy="309" r="11" fill="hsl(92 78% 72%)" opacity="0.04"/><circle cx="411" cy="127" r="7" fill="hsl(92 78% 72%)" opacity="0.19"/><circle cx="425" cy="90" r="14" fill="hsl(92 78% 72%)" opacity="0.02"/><circle cx="198" cy="129" r="5" fill="hsl(92 78% 72%)" opacity="0.23"/><circle cx="199" cy="224" r="16" fill="hsl(92 78% 72%)" opacity="0.07"/><circle cx="298" cy="160" r="15" fill="hsl(92 78% 72%)" opacity="0.09"/><path d="M171 310h131" stroke="hsl(50 72% 61%)" stroke-width="1" opacity=".18"/><path d="M121 240h171" stroke="hsl(50 72% 61%)" stroke-width="1" opacity=".18"/><path d="M48 298h206" stroke="hsl(50 72% 61%)" stroke-width="1" opacity=".18"/><path d="M224 265h248" stroke="hsl(50 72% 61%)" stroke-width="1" opacity=".18"/><path d="M118 79h235" stroke="hsl(50 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(50 72% 61%)" opacity=".08"/>
+  <g>
+          <circle cx="250" cy="184" r="91" fill="none" stroke="hsl(50 72% 61%)" stroke-width="12"/>
+          <circle cx="250" cy="184" r="62" fill="hsl(92 78% 72%)" opacity=".28"/>
+          <path d="M214 179c20-28 55-28 75 0-19 31-55 31-75 0z" fill="hsl(50 72% 61%)" opacity=".8"/>
+          <path d="M225 208c18 14 40 14 58 0" fill="none" stroke="hsl(92 78% 72%)" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="236" cy="162" r="6" fill="hsl(92 78% 72%)"/>
+          <circle cx="267" cy="159" r="6" fill="hsl(92 78% 72%)"/>
+        </g>
+  <text x="34" y="42" fill="hsl(92 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(50 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · GASTRONOMIA</text>
+</svg>

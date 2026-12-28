@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Tenir el cap a la lluna</title>
+  <desc id="desc">Il·lustració conceptual de Tenir el cap a la lluna per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(21 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="326" cy="240" r="5" fill="hsl(218 78% 72%)" opacity="0.01"/><circle cx="343" cy="158" r="12" fill="hsl(218 78% 72%)" opacity="0.17"/><circle cx="136" cy="232" r="6" fill="hsl(218 78% 72%)" opacity="0.01"/><circle cx="461" cy="232" r="14" fill="hsl(218 78% 72%)" opacity="0.12"/><circle cx="292" cy="309" r="11" fill="hsl(218 78% 72%)" opacity="0.19"/><circle cx="489" cy="217" r="16" fill="hsl(218 78% 72%)" opacity="0.22"/><circle cx="209" cy="56" r="8" fill="hsl(218 78% 72%)" opacity="0.05"/><circle cx="346" cy="289" r="3" fill="hsl(218 78% 72%)" opacity="0.02"/><circle cx="213" cy="156" r="12" fill="hsl(218 78% 72%)" opacity="0.01"/><circle cx="331" cy="43" r="8" fill="hsl(218 78% 72%)" opacity="0.19"/><path d="M206 126h147" stroke="hsl(176 72% 61%)" stroke-width="1" opacity=".18"/><path d="M182 228h279" stroke="hsl(176 72% 61%)" stroke-width="1" opacity=".18"/><path d="M85 76h213" stroke="hsl(176 72% 61%)" stroke-width="1" opacity=".18"/><path d="M209 158h124" stroke="hsl(176 72% 61%)" stroke-width="1" opacity=".18"/><path d="M157 168h173" stroke="hsl(176 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(176 72% 61%)" opacity=".08"/>
+  <g>
+      <path d="M174 115h162c25 0 45 20 45 45v65c0 25-20 45-45 45h-72l-57 37 10-37h-43c-25 0-45-20-45-45v-65c0-25 20-45 45-45z" fill="hsl(176 72% 61%)" opacity=".74"/>
+      <path d="M196 158h110M196 190h145M196 222h88" stroke="hsl(218 78% 72%)" stroke-width="8" stroke-linecap="round" opacity=".9"/>
+    </g>
+  <text x="34" y="42" fill="hsl(218 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(176 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · DITA</text>
+</svg>

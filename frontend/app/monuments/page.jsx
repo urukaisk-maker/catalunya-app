@@ -1,3 +1,4 @@
+import ContentImage from '@/components/ContentImage';
 import { getMonuments } from '@/lib/api';
 
 export default async function MonumentsPage() {
@@ -9,6 +10,7 @@ export default async function MonumentsPage() {
       <div className="grid">
         {monuments.map((m) => (
           <div key={m.id} className="card small">
+            <ContentImage category="monuments" name={m.nom} />
             <h3>{m.nom}</h3>
             <p><strong>Tipus:</strong> {m.tipus}</p>
             <p><strong>Municipi:</strong> {m.municipi}</p>

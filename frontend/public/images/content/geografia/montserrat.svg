@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Montserrat</title>
+  <desc id="desc">Il·lustració conceptual de Montserrat per a l'Explorador de Catalunya.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(351 42% 11%)"/>
+      <stop offset="1" stop-color="hsl(220 45% 7%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="157" cy="81" r="11" fill="hsl(188 78% 72%)" opacity="0.12"/><circle cx="151" cy="234" r="4" fill="hsl(188 78% 72%)" opacity="0.16"/><circle cx="263" cy="160" r="15" fill="hsl(188 78% 72%)" opacity="0.04"/><circle cx="402" cy="250" r="10" fill="hsl(188 78% 72%)" opacity="0.11"/><circle cx="122" cy="74" r="13" fill="hsl(188 78% 72%)" opacity="0.21"/><circle cx="216" cy="151" r="4" fill="hsl(188 78% 72%)" opacity="0.16"/><circle cx="189" cy="76" r="15" fill="hsl(188 78% 72%)" opacity="0.24"/><circle cx="525" cy="292" r="6" fill="hsl(188 78% 72%)" opacity="0.14"/><circle cx="332" cy="158" r="10" fill="hsl(188 78% 72%)" opacity="0.11"/><circle cx="479" cy="160" r="3" fill="hsl(188 78% 72%)" opacity="0.10"/><path d="M72 263h278" stroke="hsl(146 72% 61%)" stroke-width="1" opacity=".18"/><path d="M1 134h264" stroke="hsl(146 72% 61%)" stroke-width="1" opacity=".18"/><path d="M215 175h266" stroke="hsl(146 72% 61%)" stroke-width="1" opacity=".18"/><path d="M199 133h115" stroke="hsl(146 72% 61%)" stroke-width="1" opacity=".18"/><path d="M43 60h113" stroke="hsl(146 72% 61%)" stroke-width="1" opacity=".18"/>
+  <path d="M0 300 640 210v150H0z" fill="hsl(146 72% 61%)" opacity=".08"/>
+  <g>
+          <path d="M145 277 225 143l54 72 39-50 91 112z" fill="hsl(146 72% 61%)" opacity=".72"/>
+          <path d="m225 143 25 34-20 13-20-20z" fill="hsl(188 78% 72%)"/>
+          <path d="M145 277c74-25 132-23 190 0 52 20 104 18 160-3" fill="none" stroke="hsl(188 78% 72%)" stroke-width="8"/>
+          <circle cx="345" cy="108" r="24" fill="hsl(188 78% 72%)" opacity=".8"/>
+        </g>
+  <text x="34" y="42" fill="hsl(188 78% 72%)" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">EXPLORADOR DE CATALUNYA</text>
+  <text x="34" y="334" fill="hsl(146 72% 61%)" font-family="sans-serif" font-size="11" letter-spacing="2">IL·LUSTRACIO CONCEPTUAL · GEOGRAFIA</text>
+</svg>

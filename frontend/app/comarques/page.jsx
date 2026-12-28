@@ -1,3 +1,5 @@
+import ContentImage from '@/components/ContentImage';
+
 async function getComarques() {
   const res = await fetch('http://backend:5000/api/comarques', { cache: 'no-store' });
   if (!res.ok) throw new Error('Error carregant comarques');
@@ -20,6 +22,7 @@ export default async function ComarquesPage() {
           <div className="grid">
             {list.map((c) => (
               <div key={c.id} className="card small">
+                <ContentImage category="comarques" name={c.nom} />
                 <h3>{c.nom}</h3>
                 <p style={{ fontSize: '.85em', color: '#c60b1e', marginBottom: 6 }}>
                   Capital: {c.capital}
